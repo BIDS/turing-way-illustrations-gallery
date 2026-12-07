@@ -1,0 +1,2628 @@
+[
+ {
+  "id": 3332808,
+  "created": "2019-07-11T15:40:40.290562+00:00",
+  "doi_url": "https://doi.org/10.5281/zenodo.3332808",
+  "files": [
+   {
+    "key": "1728_TURI_Book sprint_19 readable code_040619.svg",
+    "size": 1006539,
+    "checksum": "md5:0f696b26dd8e581e29b8829816188123"
+   },
+   {
+    "key": "1728_TURI_Book sprint_12 chapter_040619.jpg",
+    "size": 1841140,
+    "checksum": "md5:d72c2f3d580cfd89dbc5d366779da181"
+   },
+   {
+    "key": "1728_TURI_Book sprint_45 repo2docker_040619_v2_MK.svg",
+    "size": 469938,
+    "checksum": "md5:fb69d8dc3557a99806213d1af6f7f2f3"
+   },
+   {
+    "key": "1728_TURI_Book sprint_7 community_040619.svg",
+    "size": 252449,
+    "checksum": "md5:e25905e95b0f0a8e39b27201d4d5d2ad"
+   },
+   {
+    "key": "1728_TURI_Book sprint_38 computer readable_040619.svg",
+    "size": 288788,
+    "checksum": "md5:20747ff56f3bbe0c0057b8eb8e35fb36"
+   },
+   {
+    "key": "1728_TURI_Book sprint_6 contribution_040619.svg",
+    "size": 476906,
+    "checksum": "md5:744a452ce9a78a9be83b04b216f150ff"
+   },
+   {
+    "key": "1728_TURI_Book sprint_12 chapter_040619.svg",
+    "size": 282816,
+    "checksum": "md5:613d76ce283e78e8dca2278fe8867454"
+   },
+   {
+    "key": "1728_TURI_Book sprint_26 culture shift_040619.svg",
+    "size": 389894,
+    "checksum": "md5:c378db407abb7519e9f4bd570784e020"
+   },
+   {
+    "key": "1728_TURI_Book sprint_1 first pull request_040619.svg",
+    "size": 157587,
+    "checksum": "md5:5e24bece5ae3ac1c52592a41062a2b9c"
+   },
+   {
+    "key": "1728_TURI_Book sprint_5 turing way_040619.svg",
+    "size": 148454,
+    "checksum": "md5:328a1b15936ca05829782089415e0184"
+   },
+   {
+    "key": "1728_TURI_Book sprint_17 continuous integration_040619.svg",
+    "size": 418293,
+    "checksum": "md5:b0df8c58b0f2cb221e3a8d430355788e"
+   },
+   {
+    "key": "1728_TURI_Book sprint_2 fixing links_040619.svg",
+    "size": 169037,
+    "checksum": "md5:cde16000709cc9df0a3c062a3316d493"
+   },
+   {
+    "key": "1728_TURI_Book sprint_44 FAIR journey_040619.svg",
+    "size": 769565,
+    "checksum": "md5:5769959049f2213e4d5bfc35473cda4e"
+   },
+   {
+    "key": "1728_TURI_Book sprint_18 reusable pipeline_040619.svg",
+    "size": 824953,
+    "checksum": "md5:f492ef7569067097e5cbca7ded813d4e"
+   },
+   {
+    "key": "1728_TURI_Book sprint_10 FAIR principles_040619.svg",
+    "size": 1082662,
+    "checksum": "md5:9209df06d0ac4913c3507776d422c3fd"
+   },
+   {
+    "key": "1728_TURI_Book sprint_39 reproducible replicable robust generalisable_040619.svg",
+    "size": 288659,
+    "checksum": "md5:9938619c869e1f42436c7e9cb14684ee"
+   },
+   {
+    "key": "1728_TURI_Book sprint_37 data ethics_040619.svg",
+    "size": 1094699,
+    "checksum": "md5:89a86b6af57f3ec09b806996263a0ce0"
+   },
+   {
+    "key": "1728_TURI_Book sprint_9 FAIR principles_040619.svg",
+    "size": 666459,
+    "checksum": "md5:5e96a543784081968c2b6b2f81add436"
+   },
+   {
+    "key": "1728_TURI_Book sprint_24 thanks_040619.svg",
+    "size": 1011350,
+    "checksum": "md5:ba9813b9882451f3697d976ff20f2693"
+   },
+   {
+    "key": "1728_TURI_Book sprint_8 FAIR principles_040619.svg",
+    "size": 644288,
+    "checksum": "md5:37a34bc0350df596fe80a4ebe16ba659"
+   },
+   {
+    "key": "1728_TURI_Book sprint_27 decolonising knowledge_040619.svg",
+    "size": 450226,
+    "checksum": "md5:4227ee5a7a0a9b86687e814670c56dfb"
+   },
+   {
+    "key": "1728_TURI_Book sprint_25 pandoc_040619.svg",
+    "size": 507441,
+    "checksum": "md5:76c17a6be429306a9882f00dc8dd2bec"
+   },
+   {
+    "key": "1728_TURI_Book sprint_23.1 personas_040619.svg",
+    "size": 390095,
+    "checksum": "md5:ad5d8164a832fb3ab8117cc10116c8de"
+   },
+   {
+    "key": "1728_TURI_Book sprint_11 community_040619.svg",
+    "size": 809183,
+    "checksum": "md5:3aa5488b0f7eea59e42208ce7abaa0c0"
+   },
+   {
+    "key": "1728_TURI_Book sprint_36 data research cycle_040619.svg",
+    "size": 2062109,
+    "checksum": "md5:f3ccfce834e3d57f890fec2fe63ddeea"
+   },
+   {
+    "key": "1728_TURI_Book sprint_5 turing way_040619.jpg",
+    "size": 1272482,
+    "checksum": "md5:9a55fed7f7817c7fc135a488b357a028"
+   },
+   {
+    "key": "1728_TURI_Book sprint_2 fixing links_040619.jpg",
+    "size": 1452938,
+    "checksum": "md5:12d02423d763ff71949bf8a1d8cd622d"
+   },
+   {
+    "key": "1728_TURI_Book sprint_23.1 personas_040619.jpg",
+    "size": 1886155,
+    "checksum": "md5:055b3b8e24232fb0738f1b12064056dc"
+   },
+   {
+    "key": "1728_TURI_Book sprint_39 reproducible replicable robust generalisable_040619.jpg",
+    "size": 1845751,
+    "checksum": "md5:fb75eacd89abca940e9a663a5531566f"
+   },
+   {
+    "key": "1728_TURI_Book sprint_6 contribution_040619.jpg",
+    "size": 1786534,
+    "checksum": "md5:c9e7cc0b3cc0513b638a5b1cda637925"
+   },
+   {
+    "key": "1728_TURI_Book sprint_38 computer readable_040619.jpg",
+    "size": 1532377,
+    "checksum": "md5:edd51e42f27e4ce934c3cddbe17d0177"
+   },
+   {
+    "key": "1728_TURI_Book sprint_1 first pull request_040619.jpg",
+    "size": 1225351,
+    "checksum": "md5:261c0742b494431ad00faafd94d31ea5"
+   },
+   {
+    "key": "1728_TURI_Book sprint_37 data ethics_040619.jpg",
+    "size": 2165323,
+    "checksum": "md5:4214c163a4f29dd12167c23aaa73ec39"
+   },
+   {
+    "key": "1728_TURI_Book sprint_17 continuous integration_040619.jpg",
+    "size": 1772616,
+    "checksum": "md5:b7345bd2a5dc0eab7d93ac157f0b9624"
+   },
+   {
+    "key": "1728_TURI_Book sprint_45 repo2docker_040619_v2_MK.jpg",
+    "size": 2177962,
+    "checksum": "md5:609acf4637619cdddc044e3313f7aeda"
+   },
+   {
+    "key": "1728_TURI_Book sprint_27 decolonising knowledge_040619.jpg",
+    "size": 1148146,
+    "checksum": "md5:7f951346e95f5826bad50870d2a8a7a9"
+   },
+   {
+    "key": "1728_TURI_Book sprint_19 readable code_040619.jpg",
+    "size": 2440649,
+    "checksum": "md5:13701dfa4b2ca33f6d66173a73ada59d"
+   },
+   {
+    "key": "1728_TURI_Book sprint_36 data research cycle_040619.jpg",
+    "size": 3812508,
+    "checksum": "md5:8942c0c441f8450d955e054c8769f6bf"
+   },
+   {
+    "key": "1728_TURI_Book sprint_44 FAIR journey_040619.jpg",
+    "size": 2088385,
+    "checksum": "md5:74262b7785e2c5f073b596c40fdf0a00"
+   },
+   {
+    "key": "1728_TURI_Book sprint_11 community_040619.jpg",
+    "size": 2352715,
+    "checksum": "md5:7fc989768a6d829e201dcb7eae82877f"
+   },
+   {
+    "key": "1728_TURI_Book sprint_10 FAIR principles_040619.jpg",
+    "size": 1645758,
+    "checksum": "md5:4d71a7b0165bff01025064c5af6b2bb8"
+   },
+   {
+    "key": "1728_TURI_Book sprint_18 reusable pipeline_040619.jpg",
+    "size": 1741906,
+    "checksum": "md5:51216d76bc59cc531dc12d90c183f85d"
+   },
+   {
+    "key": "1728_TURI_Book sprint_24 thanks_040619.jpg",
+    "size": 2667393,
+    "checksum": "md5:94e3fa20943f0ed33ba7a52dab200fcc"
+   },
+   {
+    "key": "1728_TURI_Book sprint_9 FAIR principles_040619.jpg",
+    "size": 1970122,
+    "checksum": "md5:5d0d54a3e8c7bd0c2fa634faf3cb4400"
+   },
+   {
+    "key": "1728_TURI_Book sprint_8 FAIR principles_040619.jpg",
+    "size": 2322201,
+    "checksum": "md5:d41f71d331ac1cd4e357e5a68f03aadd"
+   },
+   {
+    "key": "1728_TURI_Book sprint_25 pandoc_040619.jpg",
+    "size": 1377430,
+    "checksum": "md5:b0b21c391174dbfd405c4df328da9d35"
+   },
+   {
+    "key": "1728_TURI_Book sprint_26 culture shift_040619.jpg",
+    "size": 1482578,
+    "checksum": "md5:5618ee247c25e0c2aed0eb1f3da7f1fe"
+   },
+   {
+    "key": "1728_TURI_Book sprint_7 community_040619.jpg",
+    "size": 1674145,
+    "checksum": "md5:b4e5b38f8805b57799003c76436f9249"
+   }
+  ]
+ },
+ {
+  "id": 3678226,
+  "created": "2020-02-21T11:53:56.333264+00:00",
+  "doi_url": "https://doi.org/10.5281/zenodo.3678226",
+  "files": [
+   {
+    "key": "ResearchCycle.svg",
+    "size": 2062109,
+    "checksum": "md5:f3ccfce834e3d57f890fec2fe63ddeea"
+   },
+   {
+    "key": "zz-TuringWay-Scriberia-AllJPGs.zip",
+    "size": 35155678,
+    "checksum": "md5:892cb9f786a8160d00725b8ff0d9092c"
+   },
+   {
+    "key": "TooEasyNotToDo.svg",
+    "size": 1082662,
+    "checksum": "md5:9209df06d0ac4913c3507776d422c3fd"
+   },
+   {
+    "key": "ThatCouldBeAChapter.svg",
+    "size": 282816,
+    "checksum": "md5:613d76ce283e78e8dca2278fe8867454"
+   },
+   {
+    "key": "ThankYou.svg",
+    "size": 1011350,
+    "checksum": "md5:ba9813b9882451f3697d976ff20f2693"
+   },
+   {
+    "key": "RoadToReproducibility.svg",
+    "size": 148454,
+    "checksum": "md5:328a1b15936ca05829782089415e0184"
+   },
+   {
+    "key": "ReproducibleJourney.svg",
+    "size": 769565,
+    "checksum": "md5:5769959049f2213e4d5bfc35473cda4e"
+   },
+   {
+    "key": "ReproducibleDefinitionGrid.svg",
+    "size": 288659,
+    "checksum": "md5:9938619c869e1f42436c7e9cb14684ee"
+   },
+   {
+    "key": "ReadableCode.svg",
+    "size": 1006539,
+    "checksum": "md5:0f696b26dd8e581e29b8829816188123"
+   },
+   {
+    "key": "Personas.svg",
+    "size": 390095,
+    "checksum": "md5:ad5d8164a832fb3ab8117cc10116c8de"
+   },
+   {
+    "key": "Pandoc.svg",
+    "size": 507441,
+    "checksum": "md5:76c17a6be429306a9882f00dc8dd2bec"
+   },
+   {
+    "key": "NotificationsAndSurveillence.svg",
+    "size": 1094699,
+    "checksum": "md5:89a86b6af57f3ec09b806996263a0ce0"
+   },
+   {
+    "key": "MachineReadable.svg",
+    "size": 288788,
+    "checksum": "md5:20747ff56f3bbe0c0057b8eb8e35fb36"
+   },
+   {
+    "key": "MachineLearningReusablePipeline.svg",
+    "size": 824953,
+    "checksum": "md5:f492ef7569067097e5cbca7ded813d4e"
+   },
+   {
+    "key": "FixingLinks.svg",
+    "size": 169037,
+    "checksum": "md5:cde16000709cc9df0a3c062a3316d493"
+   },
+   {
+    "key": "FirstPullRequest.svg",
+    "size": 157587,
+    "checksum": "md5:5e24bece5ae3ac1c52592a41062a2b9c"
+   },
+   {
+    "key": "FirstPullRequest.jpg",
+    "size": 1225351,
+    "checksum": "md5:261c0742b494431ad00faafd94d31ea5"
+   },
+   {
+    "key": "FAIRPrinciples.svg",
+    "size": 644288,
+    "checksum": "md5:37a34bc0350df596fe80a4ebe16ba659"
+   },
+   {
+    "key": "FAIRDomains.svg",
+    "size": 666459,
+    "checksum": "md5:5e96a543784081968c2b6b2f81add436"
+   },
+   {
+    "key": "DecolonisingKnowledge.svg",
+    "size": 450226,
+    "checksum": "md5:4227ee5a7a0a9b86687e814670c56dfb"
+   },
+   {
+    "key": "BinderHub.svg",
+    "size": 469938,
+    "checksum": "md5:fb69d8dc3557a99806213d1af6f7f2f3"
+   },
+   {
+    "key": "CommunityNetwork.svg",
+    "size": 252449,
+    "checksum": "md5:e25905e95b0f0a8e39b27201d4d5d2ad"
+   },
+   {
+    "key": "Community.svg",
+    "size": 809183,
+    "checksum": "md5:3aa5488b0f7eea59e42208ce7abaa0c0"
+   },
+   {
+    "key": "ContinuousIntegration.svg",
+    "size": 418293,
+    "checksum": "md5:b0df8c58b0f2cb221e3a8d430355788e"
+   },
+   {
+    "key": "Contributing.svg",
+    "size": 476906,
+    "checksum": "md5:744a452ce9a78a9be83b04b216f150ff"
+   },
+   {
+    "key": "CultureShift.svg",
+    "size": 389894,
+    "checksum": "md5:c378db407abb7519e9f4bd570784e020"
+   },
+   {
+    "key": "TooEasyNotToDo.jpg",
+    "size": 1645758,
+    "checksum": "md5:4d71a7b0165bff01025064c5af6b2bb8"
+   },
+   {
+    "key": "ThatCouldBeAChapter.jpg",
+    "size": 1841140,
+    "checksum": "md5:d72c2f3d580cfd89dbc5d366779da181"
+   },
+   {
+    "key": "ThankYou.jpg",
+    "size": 2667393,
+    "checksum": "md5:94e3fa20943f0ed33ba7a52dab200fcc"
+   },
+   {
+    "key": "RoadToReproducibility.jpg",
+    "size": 1272482,
+    "checksum": "md5:9a55fed7f7817c7fc135a488b357a028"
+   },
+   {
+    "key": "ResearchCycle.jpg",
+    "size": 3812508,
+    "checksum": "md5:8942c0c441f8450d955e054c8769f6bf"
+   },
+   {
+    "key": "ReproducibleJourney.jpg",
+    "size": 2088385,
+    "checksum": "md5:74262b7785e2c5f073b596c40fdf0a00"
+   },
+   {
+    "key": "ReproducibleDefinitionGrid.jpg",
+    "size": 1845751,
+    "checksum": "md5:fb75eacd89abca940e9a663a5531566f"
+   },
+   {
+    "key": "ReadableCode.jpg",
+    "size": 2440649,
+    "checksum": "md5:13701dfa4b2ca33f6d66173a73ada59d"
+   },
+   {
+    "key": "Personas.jpg",
+    "size": 1886155,
+    "checksum": "md5:055b3b8e24232fb0738f1b12064056dc"
+   },
+   {
+    "key": "Pandoc.jpg",
+    "size": 1377430,
+    "checksum": "md5:b0b21c391174dbfd405c4df328da9d35"
+   },
+   {
+    "key": "NotificationsAndSurveillence.jpg",
+    "size": 2165323,
+    "checksum": "md5:4214c163a4f29dd12167c23aaa73ec39"
+   },
+   {
+    "key": "MachineReadable.jpg",
+    "size": 1532377,
+    "checksum": "md5:edd51e42f27e4ce934c3cddbe17d0177"
+   },
+   {
+    "key": "MachineLearningReusablePipeline.jpg",
+    "size": 1741906,
+    "checksum": "md5:51216d76bc59cc531dc12d90c183f85d"
+   },
+   {
+    "key": "FixingLinks.jpg",
+    "size": 1452938,
+    "checksum": "md5:12d02423d763ff71949bf8a1d8cd622d"
+   },
+   {
+    "key": "FAIRPrinciples.jpg",
+    "size": 2322201,
+    "checksum": "md5:d41f71d331ac1cd4e357e5a68f03aadd"
+   },
+   {
+    "key": "FAIRDomains.jpg",
+    "size": 1970122,
+    "checksum": "md5:5d0d54a3e8c7bd0c2fa634faf3cb4400"
+   },
+   {
+    "key": "DecolonisingKnowledge.jpg",
+    "size": 1148146,
+    "checksum": "md5:7f951346e95f5826bad50870d2a8a7a9"
+   },
+   {
+    "key": "BinderHub.jpg",
+    "size": 2177962,
+    "checksum": "md5:609acf4637619cdddc044e3313f7aeda"
+   },
+   {
+    "key": "Community.jpg",
+    "size": 2352715,
+    "checksum": "md5:7fc989768a6d829e201dcb7eae82877f"
+   },
+   {
+    "key": "CommunityNetwork.jpg",
+    "size": 1674145,
+    "checksum": "md5:b4e5b38f8805b57799003c76436f9249"
+   },
+   {
+    "key": "ContinuousIntegration.jpg",
+    "size": 1772616,
+    "checksum": "md5:b7345bd2a5dc0eab7d93ac157f0b9624"
+   },
+   {
+    "key": "Contributing.jpg",
+    "size": 1786534,
+    "checksum": "md5:c9e7cc0b3cc0513b638a5b1cda637925"
+   },
+   {
+    "key": "CultureShift.jpg",
+    "size": 1482578,
+    "checksum": "md5:5618ee247c25e0c2aed0eb1f3da7f1fe"
+   }
+  ]
+ },
+ {
+  "id": 3695300,
+  "created": "2020-03-03T12:34:32.264290+00:00",
+  "doi_url": "https://doi.org/10.5281/zenodo.3695300",
+  "files": [
+   {
+    "key": "zz-May2019-AllSVGs.zip",
+    "size": 4414643,
+    "checksum": "md5:5b1297ad9b73df771d1dad052f0622dc"
+   },
+   {
+    "key": "zz-May2019-AllPNGs.zip",
+    "size": 56121745,
+    "checksum": "md5:9a1791a3f40f7989e7370bb32653a790"
+   },
+   {
+    "key": "zz-May2019-AllPDFs.zip",
+    "size": 39340038,
+    "checksum": "md5:07269d73717f38ace0cb0560ed2b6eaf"
+   },
+   {
+    "key": "zz-May2019-AllJPGs.zip",
+    "size": 35155678,
+    "checksum": "md5:f908cc94cb247f24413a057e2dcf3986"
+   },
+   {
+    "key": "zz-Feb2020-AllSVGs.zip",
+    "size": 6228661,
+    "checksum": "md5:c57858873578912817e30f32843ed43e"
+   },
+   {
+    "key": "zz-Feb2020-AllPNGs.zip",
+    "size": 15833992,
+    "checksum": "md5:61d355eccc1ce2eb50f8ba24df37ee30"
+   },
+   {
+    "key": "zz-Feb2020-AllPDFs.zip",
+    "size": 15625954,
+    "checksum": "md5:ba7f44c49bf973230868a91fa52460e7"
+   },
+   {
+    "key": "zz-Feb2020-AllJPGs.zip",
+    "size": 16936726,
+    "checksum": "md5:f3347389c96a48b4f76fa18c4f263013"
+   },
+   {
+    "key": "BannerWelcome.jpg",
+    "size": 769112,
+    "checksum": "md5:41f49cfa08d964e4c28265ec813aa97d"
+   },
+   {
+    "key": "Outreach.jpg",
+    "size": 956751,
+    "checksum": "md5:653683c42e484b4c1ef79fb474d8cb97"
+   },
+   {
+    "key": "DOI.jpg",
+    "size": 890203,
+    "checksum": "md5:488bbc239a8b5a03a4072cb29d203a59"
+   },
+   {
+    "key": "Pandoc.jpg",
+    "size": 1377430,
+    "checksum": "md5:b0b21c391174dbfd405c4df328da9d35"
+   },
+   {
+    "key": "ErrorManagement.jpg",
+    "size": 848409,
+    "checksum": "md5:5701be270462d6ea7afaaf4f59c222e8"
+   },
+   {
+    "key": "FAIRDomains.jpg",
+    "size": 1970122,
+    "checksum": "md5:5d0d54a3e8c7bd0c2fa634faf3cb4400"
+   },
+   {
+    "key": "Personas.jpg",
+    "size": 1886155,
+    "checksum": "md5:055b3b8e24232fb0738f1b12064056dc"
+   },
+   {
+    "key": "PrivateData.jpg",
+    "size": 685533,
+    "checksum": "md5:f12b427c9e0c4dce6fc6f3a64354adee"
+   },
+   {
+    "key": "ProjectDesign.jpg",
+    "size": 907661,
+    "checksum": "md5:49f13efa347a7351650b28c39079f52f"
+   },
+   {
+    "key": "ProjectHistory.jpg",
+    "size": 920129,
+    "checksum": "md5:972f16cd8f7ae5a4fba7f5f94de73ef7"
+   },
+   {
+    "key": "Provenance.jpg",
+    "size": 1043915,
+    "checksum": "md5:df488ffcf457b28b9ed774308b3c3a50"
+   },
+   {
+    "key": "ReadableCode.jpg",
+    "size": 2440649,
+    "checksum": "md5:13701dfa4b2ca33f6d66173a73ada59d"
+   },
+   {
+    "key": "FAIRPrinciples.jpg",
+    "size": 2322201,
+    "checksum": "md5:d41f71d331ac1cd4e357e5a68f03aadd"
+   },
+   {
+    "key": "FirstPullRequest.jpg",
+    "size": 1225351,
+    "checksum": "md5:261c0742b494431ad00faafd94d31ea5"
+   },
+   {
+    "key": "FixingLinks.jpg",
+    "size": 1452938,
+    "checksum": "md5:12d02423d763ff71949bf8a1d8cd622d"
+   },
+   {
+    "key": "Jupyter.jpg",
+    "size": 1394687,
+    "checksum": "md5:973db21f58f202520b145f6164db453e"
+   },
+   {
+    "key": "ReproducibleDefinitionGrid.jpg",
+    "size": 1845751,
+    "checksum": "md5:fb75eacd89abca940e9a663a5531566f"
+   },
+   {
+    "key": "LegalRestrictions.jpg",
+    "size": 747617,
+    "checksum": "md5:32c697c7d7fe0398abb81613816d7785"
+   },
+   {
+    "key": "LogoDetailWithText.jpg",
+    "size": 436818,
+    "checksum": "md5:45a96796e5f324309eac4913aacbeeb7"
+   },
+   {
+    "key": "LogoNoDetailNoText.jpg",
+    "size": 90742,
+    "checksum": "md5:141dc00863427fb8acf0d5a7ccb440b5"
+   },
+   {
+    "key": "DistributedCollaboration.jpg",
+    "size": 1099539,
+    "checksum": "md5:0372aad2013b4b6218739c047c8452e8"
+   },
+   {
+    "key": "DecolonisingKnowledge.jpg",
+    "size": 1148146,
+    "checksum": "md5:7f951346e95f5826bad50870d2a8a7a9"
+   },
+   {
+    "key": "ReproducibleJourney.jpg",
+    "size": 2088385,
+    "checksum": "md5:74262b7785e2c5f073b596c40fdf0a00"
+   },
+   {
+    "key": "ResearchCompendium.jpg",
+    "size": 1046572,
+    "checksum": "md5:67f1ec6d1ded9eefcce2f41561d9c5bb"
+   },
+   {
+    "key": "LogoNoDetailWithText.jpg",
+    "size": 123268,
+    "checksum": "md5:f26796847640e99a8162f88b07990254"
+   },
+   {
+    "key": "BannerCongratulations.jpg",
+    "size": 466734,
+    "checksum": "md5:7a3994bcf27cd667bea48501ae4360f5"
+   },
+   {
+    "key": "DataEcosystem.jpg",
+    "size": 1148323,
+    "checksum": "md5:1de777646e1f64911b21487bd25b4129"
+   },
+   {
+    "key": "CultureShift.jpg",
+    "size": 1482578,
+    "checksum": "md5:5618ee247c25e0c2aed0eb1f3da7f1fe"
+   },
+   {
+    "key": "Contributing.jpg",
+    "size": 1786534,
+    "checksum": "md5:c9e7cc0b3cc0513b638a5b1cda637925"
+   },
+   {
+    "key": "MachineLearningReusablePipeline.jpg",
+    "size": 1741906,
+    "checksum": "md5:51216d76bc59cc531dc12d90c183f85d"
+   },
+   {
+    "key": "BannerThanks.jpg",
+    "size": 637049,
+    "checksum": "md5:f943a53650b5ce962311746acc6efff8"
+   },
+   {
+    "key": "MachineReadable.jpg",
+    "size": 1532377,
+    "checksum": "md5:edd51e42f27e4ce934c3cddbe17d0177"
+   },
+   {
+    "key": "ContinuousIntegration.jpg",
+    "size": 1772616,
+    "checksum": "md5:b7345bd2a5dc0eab7d93ac157f0b9624"
+   },
+   {
+    "key": "NotificationsAndSurveillence.jpg",
+    "size": 2165323,
+    "checksum": "md5:4214c163a4f29dd12167c23aaa73ec39"
+   },
+   {
+    "key": "OrcidIDs.jpg",
+    "size": 987629,
+    "checksum": "md5:5f76f737cbd8476936b4e1d42e51a8f5"
+   },
+   {
+    "key": "VersionControl.jpg",
+    "size": 929009,
+    "checksum": "md5:05620626570302099f1c9a0d1094e36f"
+   },
+   {
+    "key": "TuringWayPathway.jpg",
+    "size": 1183644,
+    "checksum": "md5:52c073e1bce89f67ceed6d34d05e6f38"
+   },
+   {
+    "key": "Translation.jpg",
+    "size": 814686,
+    "checksum": "md5:9ebd771d9f565a42fd6bd4e4dfc70aa2"
+   },
+   {
+    "key": "ResearchCycle.jpg",
+    "size": 3812508,
+    "checksum": "md5:8942c0c441f8450d955e054c8769f6bf"
+   },
+   {
+    "key": "TooEasyNotToDo.jpg",
+    "size": 1645758,
+    "checksum": "md5:4d71a7b0165bff01025064c5af6b2bb8"
+   },
+   {
+    "key": "BinderHub.jpg",
+    "size": 2177962,
+    "checksum": "md5:609acf4637619cdddc044e3313f7aeda"
+   },
+   {
+    "key": "CommunityNetwork.jpg",
+    "size": 1674145,
+    "checksum": "md5:b4e5b38f8805b57799003c76436f9249"
+   },
+   {
+    "key": "Community.jpg",
+    "size": 2352715,
+    "checksum": "md5:7fc989768a6d829e201dcb7eae82877f"
+   },
+   {
+    "key": "Collaboration.jpg",
+    "size": 1172085,
+    "checksum": "md5:b9e3de4d4e2c1999a4cef193bd54cbe1"
+   },
+   {
+    "key": "RoadToReproducibility.jpg",
+    "size": 1272482,
+    "checksum": "md5:9a55fed7f7817c7fc135a488b357a028"
+   },
+   {
+    "key": "ThatCouldBeAChapter.jpg",
+    "size": 1841140,
+    "checksum": "md5:d72c2f3d580cfd89dbc5d366779da181"
+   },
+   {
+    "key": "ThankYou.jpg",
+    "size": 2667393,
+    "checksum": "md5:94e3fa20943f0ed33ba7a52dab200fcc"
+   }
+  ]
+ },
+ {
+  "id": 4323154,
+  "created": "2020-12-15T16:17:06.572598+00:00",
+  "doi_url": "https://doi.org/10.5281/zenodo.4323154",
+  "files": [
+   {
+    "key": "SoftwareLibraryFeedback.jpg",
+    "size": 4082293,
+    "checksum": "md5:95b71744ded4cba658598ab92af4d8cc"
+   },
+   {
+    "key": "zz-Nov2020-AllJPGs.zip",
+    "size": 82382255,
+    "checksum": "md5:219c3a19a1aa42d6bc15e6c85a45836f"
+   },
+   {
+    "key": "zz-Nov2020-AllPDFs.zip",
+    "size": 82466745,
+    "checksum": "md5:285c42cc95721c4059e8812fee4973a8"
+   },
+   {
+    "key": "zz-May2019-AllSVGs.zip",
+    "size": 4414643,
+    "checksum": "md5:5b1297ad9b73df771d1dad052f0622dc"
+   },
+   {
+    "key": "zz-May2019-AllPNGs.zip",
+    "size": 56121745,
+    "checksum": "md5:9a1791a3f40f7989e7370bb32653a790"
+   },
+   {
+    "key": "DataEqualspeople.jpg",
+    "size": 4381684,
+    "checksum": "md5:bb8b1ff94f9f0ccce92f49c0475ed64c"
+   },
+   {
+    "key": "zz-May2019-AllPDFs.zip",
+    "size": 39340038,
+    "checksum": "md5:07269d73717f38ace0cb0560ed2b6eaf"
+   },
+   {
+    "key": "zz-May2019-AllJPGs.zip",
+    "size": 35155678,
+    "checksum": "md5:f908cc94cb247f24413a057e2dcf3986"
+   },
+   {
+    "key": "zz-Feb2020-AllJPGs.zip",
+    "size": 16936726,
+    "checksum": "md5:f3347389c96a48b4f76fa18c4f263013"
+   },
+   {
+    "key": "zz-Feb2020-AllPDFs.zip",
+    "size": 15625954,
+    "checksum": "md5:ba7f44c49bf973230868a91fa52460e7"
+   },
+   {
+    "key": "zz-Feb2020-AllPNGs.zip",
+    "size": 15833992,
+    "checksum": "md5:61d355eccc1ce2eb50f8ba24df37ee30"
+   },
+   {
+    "key": "zz-Nov2020-AllPNGs.zip",
+    "size": 146265724,
+    "checksum": "md5:5496ebc2b46163b0c8a7d7a18b8c9ebd"
+   },
+   {
+    "key": "zz-Feb2020-AllSVGs.zip",
+    "size": 6228661,
+    "checksum": "md5:c57858873578912817e30f32843ed43e"
+   },
+   {
+    "key": "ContinuousIntegration.jpg",
+    "size": 3169317,
+    "checksum": "md5:d3ddc0f86d3a625b827675af213a98bb"
+   },
+   {
+    "key": "BugsAreFeatures.jpg",
+    "size": 3030281,
+    "checksum": "md5:697144e44526995b94d04bce46f6bdf4"
+   },
+   {
+    "key": "EthicalResearch.jpg",
+    "size": 2954049,
+    "checksum": "md5:2a63ccbeccd742b33ab0d41c372d49d4"
+   },
+   {
+    "key": "OpenSourceCollaboration.jpg",
+    "size": 3806168,
+    "checksum": "md5:357e53cfd0904b0768e0816774b2b606"
+   },
+   {
+    "key": "NoIssueNoUsers.jpg",
+    "size": 2762317,
+    "checksum": "md5:d1be810d451d73169b744409c1cbaeff"
+   },
+   {
+    "key": "RemoteBookDash.jpg",
+    "size": 3828079,
+    "checksum": "md5:f464813ed8f124da6f51708571a2fd9e"
+   },
+   {
+    "key": "MentoredContributions.jpg",
+    "size": 3007528,
+    "checksum": "md5:be1c0f391b442da8dc001dd28fe1986e"
+   },
+   {
+    "key": "HumanRights.jpg",
+    "size": 3297217,
+    "checksum": "md5:587290b3a6b80170ec23af03c371ba5e"
+   },
+   {
+    "key": "ResearchTools.jpg",
+    "size": 2224628,
+    "checksum": "md5:fb5826f29e879c658ebd819b52cecf83"
+   },
+   {
+    "key": "HealthyLeadership.jpg",
+    "size": 4837213,
+    "checksum": "md5:d43946b87a51e085ec072a7da3c25f45"
+   },
+   {
+    "key": "HappyHolidays.jpg",
+    "size": 4171588,
+    "checksum": "md5:ebb184852c6ab114962c3fccc5045831"
+   },
+   {
+    "key": "FAIRCookBook.jpg",
+    "size": 3977843,
+    "checksum": "md5:b7f4515a49a0a700fa7c237ad312dafa"
+   },
+   {
+    "key": "EvolutionOpenScience.jpg",
+    "size": 3708081,
+    "checksum": "md5:93414ef9a01a9c12e7afc0d878a498c6"
+   },
+   {
+    "key": "EvolutionOpenResearch.jpg",
+    "size": 3808738,
+    "checksum": "md5:9191412a887dbcc0ca5461a5c3ad989b"
+   },
+   {
+    "key": "RoboDebt.jpg",
+    "size": 3378799,
+    "checksum": "md5:bacfe7e4088e90df6d509bf72fbcaa11"
+   },
+   {
+    "key": "DataStewards.jpg",
+    "size": 3069410,
+    "checksum": "md5:1247ab7b1c378da267cd24bef442aac4"
+   },
+   {
+    "key": "DataIsPeople.jpg",
+    "size": 4374555,
+    "checksum": "md5:c0418d7aa412723195bca386ef5ad0eb"
+   },
+   {
+    "key": "DataArePeople.jpg",
+    "size": 4383831,
+    "checksum": "md5:30273921923d7bbf064faf0fc705d92d"
+   },
+   {
+    "key": "TheTuringWayAcknowledgement.jpg",
+    "size": 4756273,
+    "checksum": "md5:b2975a91cbdc94d9365a106be66d60af"
+   },
+   {
+    "key": "TheTuringWayChapters.jpg",
+    "size": 4368516,
+    "checksum": "md5:c5b7f15905b4ee9fa6cf6b8fed030293"
+   },
+   {
+    "key": "BugCatching.jpg",
+    "size": 2710427,
+    "checksum": "md5:a19c4cb853ed0581a794d0b50d4c3d84"
+   },
+   {
+    "key": "TheTuringWayConsistency.jpg",
+    "size": 3408287,
+    "checksum": "md5:ebaf37deb3886abe82b345c8e5d19bb6"
+   }
+  ]
+ },
+ {
+  "id": 4906004,
+  "created": "2021-06-07T13:07:40.096360+00:00",
+  "doi_url": "https://doi.org/10.5281/zenodo.4906004",
+  "files": [
+   {
+    "key": "unionize-with-text.jpg",
+    "size": 368194,
+    "checksum": "md5:16fdbe995449904d5c164639019d353a"
+   },
+   {
+    "key": "zz-TheTuringWay-Scriberia-2019-20-AllPDF.zip",
+    "size": 137426484,
+    "checksum": "md5:a7df7aaef92838cdfab50664828aa9d7"
+   },
+   {
+    "key": "zz-Latest-TheTuringWay-Scriberia-2021-JPG-English-text.zip",
+    "size": 11504612,
+    "checksum": "md5:cc617229f7df1bd9ab73b5bf62dd2e28"
+   },
+   {
+    "key": "zz-TheTuringWay-Scriberia-2019-20-SVG-where-available.zip",
+    "size": 10409970,
+    "checksum": "md5:c111c0657f00352a10d6a1874a123fe9"
+   },
+   {
+    "key": "zz-Latest-TheTuringWay-Scriberia-2021-JPG-without-text.zip",
+    "size": 7421025,
+    "checksum": "md5:6c41cac041f41c628c259b4e99f97e9f"
+   },
+   {
+    "key": "zz-Latest-TheTuringWay-Scriberia-2021-PDF-English-text.zip",
+    "size": 33042494,
+    "checksum": "md5:bb25f482e404d25286fd1a8166b02263"
+   },
+   {
+    "key": "zz-TheTuringWay-Scriberia-2019-20-AllJPG.zip",
+    "size": 134406309,
+    "checksum": "md5:5074a3853e407ba40ca6d3193cdce3ca"
+   },
+   {
+    "key": "unionise-with-text.jpg",
+    "size": 369844,
+    "checksum": "md5:fe2248bce28c1268cac70345a4222afe"
+   },
+   {
+    "key": "zz-Latest-TheTuringWay-Scriberia-2021-PDF-without-text.zip",
+    "size": 22509636,
+    "checksum": "md5:a86090978addad90936f3e1da1cdd5f3"
+   },
+   {
+    "key": "collaboration-house-with-text.jpg",
+    "size": 514125,
+    "checksum": "md5:b6c0860265973503c20108006aaf2e17"
+   },
+   {
+    "key": "project-design-with-text.jpg",
+    "size": 363190,
+    "checksum": "md5:f8fb223218e37b35f9b6c7ca72d9cfab"
+   },
+   {
+    "key": "project-life-cycle-with-text.jpg",
+    "size": 368164,
+    "checksum": "md5:31f951736e036ec63304603e5fb2a933"
+   },
+   {
+    "key": "project-roadmap-with-text.jpg",
+    "size": 288682,
+    "checksum": "md5:0968dd3e38131648aa6711b9898eeb4d"
+   },
+   {
+    "key": "reusable-code-garden-with-text.jpg",
+    "size": 527752,
+    "checksum": "md5:77d7fdd1c2cf9878e50e3def4954e6aa"
+   },
+   {
+    "key": "open-vs-close-research-with-text.jpg",
+    "size": 363064,
+    "checksum": "md5:b1a79144e81e2016be791207cbc2c00a"
+   },
+   {
+    "key": "mountain-of-engagement-with-text.jpg",
+    "size": 555062,
+    "checksum": "md5:736304b4449cb7c8d128e0edc7d77c89"
+   },
+   {
+    "key": "jupyter-process-with-text.jpg",
+    "size": 470066,
+    "checksum": "md5:4e4a7865a1c74cf4c0ae0dab3cdd22e6"
+   },
+   {
+    "key": "goatheard-2.jpg",
+    "size": 232034,
+    "checksum": "md5:d5711667ed6acf3fe32fde13e8ae8aa0"
+   },
+   {
+    "key": "goatheard-1.jpg",
+    "size": 288614,
+    "checksum": "md5:336e8be3742fa55f94c2a98a10ba659c"
+   },
+   {
+    "key": "github-actions-with-text.jpg",
+    "size": 347016,
+    "checksum": "md5:698ece16410a219231e1bc83a26907ea"
+   },
+   {
+    "key": "file-management-manual-with-text.jpg",
+    "size": 321084,
+    "checksum": "md5:2a8d50f71ff89c1b61d6570148f25e4a"
+   },
+   {
+    "key": "file-management-digital-with-text.jpg",
+    "size": 480297,
+    "checksum": "md5:fb85daacd4d050a7b279e922b618f15f"
+   },
+   {
+    "key": "ethics-self-reflection-with-text.jpg",
+    "size": 446638,
+    "checksum": "md5:65bb20e48c30256b0b3fc005077aa3b2"
+   },
+   {
+    "key": "ethics-committee-with-text.jpg",
+    "size": 481277,
+    "checksum": "md5:f0c35b411dccc4767be937053cbc093a"
+   },
+   {
+    "key": "engaging-with-unions-with-text.jpg",
+    "size": 484927,
+    "checksum": "md5:8a3aed00b63737d8ce120befdd570c6b"
+   },
+   {
+    "key": "whistleblower-with-text.jpg",
+    "size": 311158,
+    "checksum": "md5:2c22eef9bc7037995c97f7a65496eb8c"
+   },
+   {
+    "key": "decentralised-decision-with-text.jpg",
+    "size": 313873,
+    "checksum": "md5:b3862f450bd2e8d6fd42aa99f34c3d2f"
+   },
+   {
+    "key": "data-management-plan-with-text.jpg",
+    "size": 378444,
+    "checksum": "md5:9f5fd08a9ddba466b4563a2880e9c125"
+   },
+   {
+    "key": "communication-styles-with-text.jpg",
+    "size": 444347,
+    "checksum": "md5:f9823765d3f894f1d99c10a935230443"
+   },
+   {
+    "key": "whistleblower-authority-with-text.jpg",
+    "size": 351295,
+    "checksum": "md5:969f0e81ce097b5dd0273410ee51d3c0"
+   },
+   {
+    "key": "communicate-widely-with-text.jpg",
+    "size": 311485,
+    "checksum": "md5:b000aabd59c9943fc56cca268d20082b"
+   },
+   {
+    "key": "fountain-of-open-data-with-text.jpg",
+    "size": 539292,
+    "checksum": "md5:09ed6dce1768e7d3fc1e345a2b4ceb08"
+   },
+   {
+    "key": "birds-of-open-data-with-text.jpg",
+    "size": 321865,
+    "checksum": "md5:ae740d417f90a94031759281882dae3d"
+   },
+   {
+    "key": "barriers.jpg",
+    "size": 309660,
+    "checksum": "md5:a253ce1ec322f8d9cb80b50a2cb032d1"
+   },
+   {
+    "key": "advocacy-with-text.jpg",
+    "size": 422496,
+    "checksum": "md5:18a338c970350987e3e6dbf3a79dcf31"
+   },
+   {
+    "key": "thank-you.jpg",
+    "size": 324689,
+    "checksum": "md5:7d3a11fdb432493a2bcfb9d8ca219aa3"
+   },
+   {
+    "key": "hidden-labor-with-text.jpg",
+    "size": 395662,
+    "checksum": "md5:64ab7a85255d3b8cd87ee40d61e6b751"
+   },
+   {
+    "key": "research-application-managers-with-text.jpg",
+    "size": 448755,
+    "checksum": "md5:ece6e2b1a36174c036ab7006b0e56ed3"
+   }
+  ]
+ },
+ {
+  "id": 5706310,
+  "created": "2021-11-16T21:18:51.078714+00:00",
+  "doi_url": "https://doi.org/10.5281/zenodo.5706310",
+  "files": [
+   {
+    "key": "zz-Latest-TheTuringWay-Scriberia-2021-Nov-allJPG-English-text.zip",
+    "size": 84403244,
+    "checksum": "md5:120192125ae7a5f14b76ab25a5188706"
+   },
+   {
+    "key": "zz-Latest-TheTuringWay-Scriberia-2021-Nov-allJPG-without-text.zip",
+    "size": 64866912,
+    "checksum": "md5:88fb5797ef7e0c3b607736924f5a25e7"
+   },
+   {
+    "key": "zz-Latest-TheTuringWay-Scriberia-2021-Nov-allPDF-English-text.zip",
+    "size": 84501673,
+    "checksum": "md5:2186fa5bd6c03ecf60e889b537ae4ff4"
+   },
+   {
+    "key": "zz-Latest-TheTuringWay-Scriberia-2021-Nov-allPDF-without-text.zip",
+    "size": 64947929,
+    "checksum": "md5:5bf0f0ef89a1973cfe8cf5bc62c36756"
+   },
+   {
+    "key": "zz-TheTuringWay-Scriberia-2019-20-SVG-where-available.zip",
+    "size": 10409970,
+    "checksum": "md5:c111c0657f00352a10d6a1874a123fe9"
+   },
+   {
+    "key": "zz-TheTuringWay-Scriberia-2019-21-AllJPG-English-text.zip",
+    "size": 48194683,
+    "checksum": "md5:9fc487e41458a91b95bb3a96d7869a9b"
+   },
+   {
+    "key": "zz-TheTuringWay-Scriberia-2019-21-AllPDF-English-text.zip",
+    "size": 48754347,
+    "checksum": "md5:87f953bb251373dda8f10b3cbb3d00fd"
+   },
+   {
+    "key": "zz-TheTuringWay-Scriberia-2021-May-allJPGs-without-text.zip",
+    "size": 7424213,
+    "checksum": "md5:92639a4500ad5888ff0c507a537c992b"
+   },
+   {
+    "key": "zz-TheTuringWay-Scriberia-2021-May-allPDFs-without-text.zip",
+    "size": 7453235,
+    "checksum": "md5:491ccadbfdff9e289a92660c411e52ee"
+   },
+   {
+    "key": "acknowledge-authors.jpg",
+    "size": 2355388,
+    "checksum": "md5:27bc4ac23c8ad8da39904451d56a9700"
+   },
+   {
+    "key": "autspaces.jpg",
+    "size": 3182859,
+    "checksum": "md5:e44d1638e8a9b57138f2f2f7b9964de7"
+   },
+   {
+    "key": "code-publication.jpg",
+    "size": 4961082,
+    "checksum": "md5:fc47cf9dd495da57f0e693463aa75990"
+   },
+   {
+    "key": "collaboration-types.jpg",
+    "size": 2478562,
+    "checksum": "md5:5877a5aa5706bacbe00da0be8da2304e"
+   },
+   {
+    "key": "commercial-infrastrcuture.jpg",
+    "size": 5453139,
+    "checksum": "md5:3033e5feaebc2c030c96029c92b8ca2c"
+   },
+   {
+    "key": "community-managers.jpg",
+    "size": 1666246,
+    "checksum": "md5:dc3c78579ab218664eab7f709da410a0"
+   },
+   {
+    "key": "data-stewards.jpg",
+    "size": 2661182,
+    "checksum": "md5:ac6c05eed541e96d81528bbfb976af76"
+   },
+   {
+    "key": "documentation.jpg",
+    "size": 6517139,
+    "checksum": "md5:99555ab149c267fda4506f81abc9802b"
+   },
+   {
+    "key": "environmental-data-science.jpg",
+    "size": 2587498,
+    "checksum": "md5:368ee17a984c0ab0568c06477d358dd9"
+   },
+   {
+    "key": "fireside-chat.jpg",
+    "size": 1854223,
+    "checksum": "md5:e047ceb2d94dd301ad235aa3538f8547"
+   },
+   {
+    "key": "open-publishing.jpg",
+    "size": 2425876,
+    "checksum": "md5:1f11e737fcbc3bdf95af44c2c12edd7d"
+   },
+   {
+    "key": "peer-review.jpg",
+    "size": 4905550,
+    "checksum": "md5:da765214b5a0739627163dcadfaed769"
+   },
+   {
+    "key": "peer-review-process.jpg",
+    "size": 2996370,
+    "checksum": "md5:4968909510524ec0d53ede284d8e48f3"
+   },
+   {
+    "key": "people-find-solutions.jpg",
+    "size": 1738832,
+    "checksum": "md5:de0b43a8784f8b27ca55537c8d366e88"
+   },
+   {
+    "key": "publishing-reproducibility.jpg",
+    "size": 6398352,
+    "checksum": "md5:302f22af6b67da61d7a78e508b24a70f"
+   },
+   {
+    "key": "recognition.jpg",
+    "size": 9380499,
+    "checksum": "md5:ac0fdf2c674f0d1db642ca0a189b29d9"
+   },
+   {
+    "key": "remote-collaboration.jpg",
+    "size": 4712081,
+    "checksum": "md5:923093c31365bad87dda8769b9792d74"
+   },
+   {
+    "key": "reproducible-pipeline.jpg",
+    "size": 4243681,
+    "checksum": "md5:2461a8c967828eb49eb804ed713e842d"
+   },
+   {
+    "key": "researchers-environment.jpg",
+    "size": 6397677,
+    "checksum": "md5:0d786d54b360e65d0241425ee2125655"
+   },
+   {
+    "key": "science-society.jpg",
+    "size": 4910552,
+    "checksum": "md5:0ee6cbbc6e858687cce7f0eda9ad00b9"
+   },
+   {
+    "key": "self-reflection-values.jpg",
+    "size": 3211431,
+    "checksum": "md5:e4fdbc3965e1befb2ea83b2ff9f4d035"
+   },
+   {
+    "key": "sensitive-data.jpg",
+    "size": 2482975,
+    "checksum": "md5:f6526a896286c9a1373279bda2ee2635"
+   },
+   {
+    "key": "share-work.jpg",
+    "size": 2616999,
+    "checksum": "md5:e431143a256ddb096e65422de94f8897"
+   },
+   {
+    "key": "software-credit.jpg",
+    "size": 5015456,
+    "checksum": "md5:de0ee8db00c25f8a2cef694375042eb4"
+   },
+   {
+    "key": "translation-workflow.jpg",
+    "size": 4414384,
+    "checksum": "md5:798f5cf0cad9558a03c6873b53e187ab"
+   },
+   {
+    "key": "turing-way-path.jpg",
+    "size": 3039962,
+    "checksum": "md5:0b75066975ca81a8217acc6f2849f73c"
+   },
+   {
+    "key": "turing-way-story.jpg",
+    "size": 6437590,
+    "checksum": "md5:b5ace23a43f3ce59c4deb27811b40a5d"
+   },
+   {
+    "key": "turing-way-vision.jpg",
+    "size": 3163425,
+    "checksum": "md5:be686ede899cd4619153c1dc18df7e44"
+   }
+  ]
+ },
+ {
+  "id": 6560477,
+  "created": "2022-05-18T13:45:18.154240+00:00",
+  "doi_url": "https://doi.org/10.5281/zenodo.6560477",
+  "files": [
+   {
+    "key": "skill-spectrum.pdf",
+    "size": 1830828,
+    "checksum": "md5:7d425697bd61843a87bcd1caf37c19a7"
+   },
+   {
+    "key": "zz-TheTuringWay-Scriberia-2019-20-SVG-where-available.zip",
+    "size": 10409970,
+    "checksum": "md5:c111c0657f00352a10d6a1874a123fe9"
+   },
+   {
+    "key": "digital-twin.pdf",
+    "size": 2036915,
+    "checksum": "md5:890f835bf77c34418724ae327aa5fc49"
+   },
+   {
+    "key": "research-foundation.pdf",
+    "size": 2449716,
+    "checksum": "md5:97aab0278ad143b08ffced80ac1ad987"
+   },
+   {
+    "key": "citizen-science.pdf",
+    "size": 2283930,
+    "checksum": "md5:989fd13ef7140629109a134c0ecc5505"
+   },
+   {
+    "key": "data-manager.pdf",
+    "size": 3357245,
+    "checksum": "md5:782eee5c591966eadd9401f5f9f323fc"
+   },
+   {
+    "key": "data-mining.pdf",
+    "size": 1629766,
+    "checksum": "md5:fb546db5fcbba462c5c920c4821e0802"
+   },
+   {
+    "key": "data-safe-haven.jpg",
+    "size": 4411002,
+    "checksum": "md5:d3b769b2d77f2e96e61948698305d6a6"
+   },
+   {
+    "key": "zz-TheTuringWay-previous-Scriberia-2021-May-allJPGs-without-text.zip",
+    "size": 72722164,
+    "checksum": "md5:451cf76b10f31f068f7a13c7e2e46676"
+   },
+   {
+    "key": "detecting-harmful-contents.pdf",
+    "size": 3091138,
+    "checksum": "md5:47ea737213befb48e091d7de8a148307"
+   },
+   {
+    "key": "healthy-research-tree.pdf",
+    "size": 2505870,
+    "checksum": "md5:0929980d048cc059cc1231719d3bd836"
+   },
+   {
+    "key": "healthcare-data.pdf",
+    "size": 2955139,
+    "checksum": "md5:1c5500688689f4e47b557de0e717974b"
+   },
+   {
+    "key": "research-outputs.pdf",
+    "size": 2378943,
+    "checksum": "md5:f4c6d32168a0903ce84c24acedf3597d"
+   },
+   {
+    "key": "utility-vs-privacy.pdf",
+    "size": 2796649,
+    "checksum": "md5:c1c4d5e68ac68777f27414bbb925b4fd"
+   },
+   {
+    "key": "zz-TheTuringWay-Latest-Scriberia-2021-May-AllJPG-English-text.zip",
+    "size": 63481097,
+    "checksum": "md5:bee19fee1bb8fc5764047828d8401c23"
+   },
+   {
+    "key": "zz-TheTuringWay-Latest-Scriberia-2021-May-AllJPG-without-text.zip",
+    "size": 22170845,
+    "checksum": "md5:6ab9861017222d030ccf4cfbb519fbc2"
+   },
+   {
+    "key": "zz-TheTuringWay-Latest-Scriberia-2021-May-AllPDF-English-text.zip",
+    "size": 40361136,
+    "checksum": "md5:c436d3739538c23d665e5afa2591c2a8"
+   },
+   {
+    "key": "participatory-research.pdf",
+    "size": 2786276,
+    "checksum": "md5:8e6e50821aeb2789b2b8a12453deffa9"
+   },
+   {
+    "key": "handbook-for-application.pdf",
+    "size": 2286673,
+    "checksum": "md5:1c8e922ac58d4a1d6990a84658109ea0"
+   },
+   {
+    "key": "global-collaboration.pdf",
+    "size": 1878039,
+    "checksum": "md5:022b5a7b818f3947def9872c70f45f1a"
+   },
+   {
+    "key": "machine-learning.pdf",
+    "size": 1981852,
+    "checksum": "md5:6b8a2a8695bb2894d673bf4565c22fed"
+   },
+   {
+    "key": "data-safe-haven.pdf",
+    "size": 3376892,
+    "checksum": "md5:96790a411ebf09d0f99e039e46faa40c"
+   },
+   {
+    "key": "research-evaluation.pdf",
+    "size": 2979089,
+    "checksum": "md5:8bde3874d78c5a525eea7a76824c72e4"
+   },
+   {
+    "key": "zz-TheTuringWay-Latest-Scriberia-2021-May-AllPDF-without-text.zip",
+    "size": 14254541,
+    "checksum": "md5:07cc9a9b8dc2d6691d93d23474521efe"
+   },
+   {
+    "key": "zz-TheTuringWay-previous-Scriberia-2021-May-AllJPG-English-text.zip",
+    "size": 132596113,
+    "checksum": "md5:34052a939a426b30f3a5210fa69626eb"
+   },
+   {
+    "key": "zz-TheTuringWay-previous-Scriberia-2021-May-allPDFs-without-text.zip",
+    "size": 72400358,
+    "checksum": "md5:f265a7ebbbf65b1af555d3dc98dfb503"
+   },
+   {
+    "key": "ai-for-research.pdf",
+    "size": 2266143,
+    "checksum": "md5:4d758e707b56cc5cc97e83d09dbf7015"
+   },
+   {
+    "key": "analysis-workflow.pdf",
+    "size": 2938352,
+    "checksum": "md5:7a7b4d9f00548c154ed77ec06480d31f"
+   },
+   {
+    "key": "zz-TheTuringWay-previous-Scriberia-2021-May-AllPDF-English-text.zip",
+    "size": 133255344,
+    "checksum": "md5:ed6a24305e21df7d56c6ffe5e6bab494"
+   },
+   {
+    "key": "astropy-ecosystem.pdf",
+    "size": 2258027,
+    "checksum": "md5:bfe4cb779847678326eca2e70ba2b714"
+   },
+   {
+    "key": "autspaces-research-workflow.pdf",
+    "size": 3102520,
+    "checksum": "md5:c5b7a8a55df00ae209cea2b297338e8f"
+   },
+   {
+    "key": "citizen-science.jpg",
+    "size": 3187759,
+    "checksum": "md5:edcef3a4c9f290888ac5beb1e61ad093"
+   },
+   {
+    "key": "data-manager.jpg",
+    "size": 4596692,
+    "checksum": "md5:3c61e81dc8dd6ec55669d9684d167f96"
+   },
+   {
+    "key": "data-mining.jpg",
+    "size": 2551932,
+    "checksum": "md5:09847ad4393b8bcc473eaa78f73513c8"
+   },
+   {
+    "key": "digital-twin.jpg",
+    "size": 2328326,
+    "checksum": "md5:4743a65bcc881c84f1fca83e4dba5329"
+   },
+   {
+    "key": "healthy-research-tree.jpg",
+    "size": 3195145,
+    "checksum": "md5:9548c565c2224533657312426e662517"
+   },
+   {
+    "key": "research-outputs.jpg",
+    "size": 2682177,
+    "checksum": "md5:345f70da5fa77f35ace252a37a8ef4a3"
+   },
+   {
+    "key": "skill-spectrum.jpg",
+    "size": 1984626,
+    "checksum": "md5:9ce02ac6ac44050f7fdf161cac239f04"
+   },
+   {
+    "key": "utility-vs-privacy.jpg",
+    "size": 3480890,
+    "checksum": "md5:30267a864c2bc84c6248875642e5a53b"
+   },
+   {
+    "key": "research-evaluation.jpg",
+    "size": 3983732,
+    "checksum": "md5:b4f9e056f1970d13676eef17bc4d6070"
+   },
+   {
+    "key": "participatory-research.jpg",
+    "size": 3294068,
+    "checksum": "md5:b363f86405ef9a76ae04c67ddf5606a2"
+   },
+   {
+    "key": "healthcare-data.jpg",
+    "size": 3613130,
+    "checksum": "md5:325a96e4e540b793cf149555c415b6b1"
+   },
+   {
+    "key": "handbook-for-application.jpg",
+    "size": 2766953,
+    "checksum": "md5:c3e3b6e5f544ace5f0ada93acabaa406"
+   },
+   {
+    "key": "global-collaboration.jpg",
+    "size": 2178756,
+    "checksum": "md5:c104c896974c718aad889c2b9ef91e1d"
+   },
+   {
+    "key": "machine-learning.jpg",
+    "size": 2276496,
+    "checksum": "md5:087495e53690556e27661816ea3b9b7a"
+   },
+   {
+    "key": "detecting-harmful-contents.jpg",
+    "size": 3922711,
+    "checksum": "md5:b17c27448b97b93e9ba013fd452436c0"
+   },
+   {
+    "key": "ai-for-research.jpg",
+    "size": 2811123,
+    "checksum": "md5:3111e546d9f4885230b45ebb6b44eea9"
+   },
+   {
+    "key": "analysis-workflow.jpg",
+    "size": 3655826,
+    "checksum": "md5:ab77c5cbcef8afcca528071cb4093904"
+   },
+   {
+    "key": "astropy-ecosystem.jpg",
+    "size": 2488474,
+    "checksum": "md5:dc0edf0a10181a71fe89ca8498a0afa7"
+   },
+   {
+    "key": "autspaces-research-workflow.jpg",
+    "size": 4385038,
+    "checksum": "md5:609abfd4a5e649458025853a531c1f7f"
+   }
+  ]
+ },
+ {
+  "id": 6821117,
+  "created": "2022-07-12T08:31:12.611030+00:00",
+  "doi_url": "https://doi.org/10.5281/zenodo.6821117",
+  "files": [
+   {
+    "key": "collaborative-policy.pdf",
+    "size": 1458081,
+    "checksum": "md5:cd3412ea38fbab31b774ba36f3ef74ca"
+   },
+   {
+    "key": "article-types.pdf",
+    "size": 2264146,
+    "checksum": "md5:73e2e373beb042f4f65d540d07d6d5e0"
+   },
+   {
+    "key": "archive-or-publish.pdf",
+    "size": 2194210,
+    "checksum": "md5:a5d8b131b57a88d5e3d8b868c9721f6a"
+   },
+   {
+    "key": "ai-fairness.pdf",
+    "size": 1298174,
+    "checksum": "md5:8a236108e95d49f341716e60d0521f3d"
+   },
+   {
+    "key": "community-exchange.pdf",
+    "size": 1822133,
+    "checksum": "md5:0e0c1f3f8ae5c2bf653608ed90fadf35"
+   },
+   {
+    "key": "github-workflow.pdf",
+    "size": 1757725,
+    "checksum": "md5:6c8d728f4707dbbb32ad5397f983499b"
+   },
+   {
+    "key": "github-zenodo.pdf",
+    "size": 1918071,
+    "checksum": "md5:1fb7843527c45f46d3713fd11f837e48"
+   },
+   {
+    "key": "hybrid-work.pdf",
+    "size": 1830030,
+    "checksum": "md5:8f08373376f3e87a53992722d525837f"
+   },
+   {
+    "key": "integrating-practices.pdf",
+    "size": 1727890,
+    "checksum": "md5:0b572ed29511ab02e1a6ffdab5942967"
+   },
+   {
+    "key": "legal-challenges.pdf",
+    "size": 2144026,
+    "checksum": "md5:16bae1fb094eabdc50da600174293a92"
+   },
+   {
+    "key": "low-traffic-tool.pdf",
+    "size": 1743171,
+    "checksum": "md5:25f1590b98b6272acee9e13b7951cc21"
+   },
+   {
+    "key": "open discussion.pdf",
+    "size": 3535607,
+    "checksum": "md5:3e6041d30fb8e099b4a5b2fe6ff655c9"
+   },
+   {
+    "key": "open-governance.pdf",
+    "size": 1842816,
+    "checksum": "md5:7b9491f39e728940330bab651d87ca9f"
+   },
+   {
+    "key": "rdm-storage.pdf",
+    "size": 2551302,
+    "checksum": "md5:0e26ac7247d91d9c8ba94f83fedaf720"
+   },
+   {
+    "key": "research-communities.pdf",
+    "size": 2319316,
+    "checksum": "md5:8df64983bdf3c2906ffad7009ab5aa5e"
+   },
+   {
+    "key": "research-object.pdf",
+    "size": 2288087,
+    "checksum": "md5:5cfc145f7bdce132cb300197a3ca026f"
+   },
+   {
+    "key": "reusability-loop.pdf",
+    "size": 1965457,
+    "checksum": "md5:32bf807d66e990af711b32ff1ec05a16"
+   },
+   {
+    "key": "rse-community.pdf",
+    "size": 2298429,
+    "checksum": "md5:17f8d920f9479115452c75513a5e6a67"
+   },
+   {
+    "key": "show and tell.pdf",
+    "size": 2848486,
+    "checksum": "md5:5875151396e4ff567ff9fc75727bbe52"
+   },
+   {
+    "key": "storage-archiving.pdf",
+    "size": 2153583,
+    "checksum": "md5:d9f863057c24dc9c1d6d1ea29b63a90c"
+   },
+   {
+    "key": "sustainability-path.pdf",
+    "size": 1763359,
+    "checksum": "md5:e8f67f194e9c59bf5fde25cb1fd0b945"
+   },
+   {
+    "key": "translation-memory.pdf",
+    "size": 1674198,
+    "checksum": "md5:254f638e2458a26c246150d5cca17bb7"
+   },
+   {
+    "key": "turing-rss.pdf",
+    "size": 2087923,
+    "checksum": "md5:849b641f66e589613d44e7772b1d52a3"
+   },
+   {
+    "key": "zz-TheTuringWay-Latest-Scriberia-2022-Jun-AllJPG-English-text.zip",
+    "size": 33585703,
+    "checksum": "md5:e8d124392de380cb03b440ddb0747be9"
+   },
+   {
+    "key": "zz-TheTuringWay-Latest-Scriberia-2022-Jun-AllJPG-without-text.zip",
+    "size": 29777970,
+    "checksum": "md5:b64be1eddf1173ca21b35788ad301917"
+   },
+   {
+    "key": "zz-TheTuringWay-Latest-Scriberia-2022-Jun-AllPDF-English-text.zip",
+    "size": 33660749,
+    "checksum": "md5:3eb3c28c2119879f17c960b45654d2d0"
+   },
+   {
+    "key": "zz-TheTuringWay-Latest-Scriberia-2022-Jun-AllPDF-without-text.zip",
+    "size": 29853073,
+    "checksum": "md5:aea276bd35be27367408213ed150d84b"
+   },
+   {
+    "key": "zz-TheTuringWay-previous-Scriberia-2022-Jun-AllJPG-English-text.zip",
+    "size": 196080404,
+    "checksum": "md5:7d169a0c9c883d20aae240b0f446b074"
+   },
+   {
+    "key": "zz-TheTuringWay-previous-Scriberia-2022-Jun-allJPGs-without-text.zip",
+    "size": 94893277,
+    "checksum": "md5:96b354ba4621c779b360a6582ded9ca8"
+   },
+   {
+    "key": "zz-TheTuringWay-previous-Scriberia-2022-Jun-AllPDF-English-text.zip",
+    "size": 173619674,
+    "checksum": "md5:a4ff29228f99ae64be3062965c3defea"
+   },
+   {
+    "key": "zz-TheTuringWay-previous-Scriberia-2022-Jun-allPDFs-without-text.zip",
+    "size": 86655113,
+    "checksum": "md5:e8f1ecea94f2e96961184ef95d81ff96"
+   },
+   {
+    "key": "zz-TheTuringWay-Scriberia-2019-20-SVG-where-available.zip",
+    "size": 10409970,
+    "checksum": "md5:c111c0657f00352a10d6a1874a123fe9"
+   },
+   {
+    "key": "collaborative-policy.jpg",
+    "size": 1454112,
+    "checksum": "md5:0aa136afcece5b7f66e102f321fcc07c"
+   },
+   {
+    "key": "article-types.jpg",
+    "size": 2260177,
+    "checksum": "md5:86c98b0d0e3be289c8ba30bc6d9e4d1c"
+   },
+   {
+    "key": "archive-or-publish.jpg",
+    "size": 2190241,
+    "checksum": "md5:9927ce30b6461ffc2680732c1c63ec68"
+   },
+   {
+    "key": "community-exchange.jpg",
+    "size": 1818164,
+    "checksum": "md5:3bbd7dd888c202d9f231aee3418b0ed0"
+   },
+   {
+    "key": "ai-fairness.jpg",
+    "size": 1293723,
+    "checksum": "md5:a7963c72a71620ef2e5b01fa5927c5d1"
+   },
+   {
+    "key": "github-workflow.jpg",
+    "size": 1753756,
+    "checksum": "md5:221e3436fa8d3781637c130d0d619abf"
+   },
+   {
+    "key": "github-zenodo.jpg",
+    "size": 1914102,
+    "checksum": "md5:933eeeee8dba0ca0ff64bfd6e2c38195"
+   },
+   {
+    "key": "hybrid-work.jpg",
+    "size": 1826061,
+    "checksum": "md5:9cb396303e22731dc3860557295b7f0d"
+   },
+   {
+    "key": "integrating-practices.jpg",
+    "size": 1723921,
+    "checksum": "md5:a797c2a7b65d9e5c5aee45f1dc2e9882"
+   },
+   {
+    "key": "legal-challenges.jpg",
+    "size": 2140057,
+    "checksum": "md5:c82370680dbaf264b442234dfa2e672a"
+   },
+   {
+    "key": "low-traffic-tool.jpg",
+    "size": 1739202,
+    "checksum": "md5:ff6090f0b38378179a85df0eb7481fc6"
+   },
+   {
+    "key": "open discussion.jpg",
+    "size": 3531155,
+    "checksum": "md5:c9e642a1cfb9219aa60d71f224054a03"
+   },
+   {
+    "key": "open-governance.jpg",
+    "size": 1838847,
+    "checksum": "md5:f60fed38d67fb0ac75403e1431faf5a7"
+   },
+   {
+    "key": "rdm-storage.jpg",
+    "size": 2547333,
+    "checksum": "md5:5f603eb70e89c46c053a4d5867acd0f1"
+   },
+   {
+    "key": "research-communities.jpg",
+    "size": 2315347,
+    "checksum": "md5:342e7a1798669710a5748aa211f304f6"
+   },
+   {
+    "key": "research-object.jpg",
+    "size": 2284118,
+    "checksum": "md5:4f2296af5c349f4077502005eda28260"
+   },
+   {
+    "key": "reusability-loop.jpg",
+    "size": 1961488,
+    "checksum": "md5:3feddde62e3891ae320ba0f894991468"
+   },
+   {
+    "key": "rse-community.jpg",
+    "size": 2294460,
+    "checksum": "md5:109ba6c8cca2f1f35ac5e3cc075d919e"
+   },
+   {
+    "key": "show and tell.jpg",
+    "size": 2844517,
+    "checksum": "md5:0d4061fe3f1b0258bd3add040df6a4df"
+   },
+   {
+    "key": "storage-archiving.jpg",
+    "size": 2149614,
+    "checksum": "md5:a3dcd66aad2791ae2aa1b355360754b3"
+   },
+   {
+    "key": "sustainability-path.jpg",
+    "size": 1759390,
+    "checksum": "md5:987b10685b90fde4d8acc10921822e9c"
+   },
+   {
+    "key": "translation-memory.jpg",
+    "size": 1670229,
+    "checksum": "md5:bad41068ea7e9c27a60894c5b24092a7"
+   },
+   {
+    "key": "turing-rss.jpg",
+    "size": 2083954,
+    "checksum": "md5:90781b20adcd5d8c4b83c335d6aac10b"
+   }
+  ]
+ },
+ {
+  "id": 7587336,
+  "created": "2023-01-30T23:16:32.422549+00:00",
+  "doi_url": "https://doi.org/10.5281/zenodo.7587336",
+  "files": [
+   {
+    "key": "data-wrangler.pdf",
+    "size": 2636095,
+    "checksum": "md5:c6fec82eb6ea720d0da1131b56f2c59c"
+   },
+   {
+    "key": "open-ai.pdf",
+    "size": 3058670,
+    "checksum": "md5:aa18c68d27ebdc4baeea073b73d96b17"
+   },
+   {
+    "key": "people-process.pdf",
+    "size": 2815490,
+    "checksum": "md5:dc6d3dc005b169c1bf05a58d81b4329c"
+   },
+   {
+    "key": "notebook-cycle.pdf",
+    "size": 2630536,
+    "checksum": "md5:8fdf2ef7b6b2c9d67d9b4a05cb694415"
+   },
+   {
+    "key": "maintenance-turing-way.pdf",
+    "size": 3475997,
+    "checksum": "md5:a95f6c302c5a26380529933181234460"
+   },
+   {
+    "key": "maintenance-open-source.pdf",
+    "size": 3470082,
+    "checksum": "md5:2844cdf2a6b9b90185965cf95a250d75"
+   },
+   {
+    "key": "practitioners-hub.pdf",
+    "size": 3365163,
+    "checksum": "md5:e30ec4e02998c534be625292abfa95de"
+   },
+   {
+    "key": "responsible-data-use.pdf",
+    "size": 2575248,
+    "checksum": "md5:23f20907bbf90301b580abe8b8d25929"
+   },
+   {
+    "key": "data-curation.pdf",
+    "size": 3095996,
+    "checksum": "md5:d0cf43aec7cfebd2e7e1d60c83665d1b"
+   },
+   {
+    "key": "rse-roles.pdf",
+    "size": 2738166,
+    "checksum": "md5:23c1e618902d2904c0dc619021be5022"
+   },
+   {
+    "key": "accessibility-guide.pdf",
+    "size": 3236072,
+    "checksum": "md5:1dbb038b76fd9923c5ce06e1be65ab9f"
+   },
+   {
+    "key": "seasonal-care.pdf",
+    "size": 2893230,
+    "checksum": "md5:e985246065936ef2b90a933afac4eb9d"
+   },
+   {
+    "key": "skill-sharing.pdf",
+    "size": 2132595,
+    "checksum": "md5:69446b2a07aea4164dee799d05f5b01c"
+   },
+   {
+    "key": "turing-way-talks.pdf",
+    "size": 2183291,
+    "checksum": "md5:00a733afcce40da05331bcd3fc60b168"
+   },
+   {
+    "key": "zz-TheTuringWay-Latest-Scriberia-2022-Nov-AllJPG-English-text.zip",
+    "size": 34356103,
+    "checksum": "md5:8b7a26fa0c39ec246e0e829a1dcfc13a"
+   },
+   {
+    "key": "localisation.pdf",
+    "size": 3176488,
+    "checksum": "md5:32c7de311e659a0f1fc1143c0f202332"
+   },
+   {
+    "key": "zz-TheTuringWay-Latest-Scriberia-2022-Nov-AllJPG-without-text.zip",
+    "size": 24469825,
+    "checksum": "md5:0e6eb24a0de15163e81cd8bee40074b1"
+   },
+   {
+    "key": "zz-TheTuringWay-Latest-Scriberia-2022-Nov-AllPDF-English-text.zip",
+    "size": 34415753,
+    "checksum": "md5:e4bbd2bf2ce466799008ab171d106545"
+   },
+   {
+    "key": "zz-TheTuringWay-Scriberia-2019-20-SVG-where-available.zip",
+    "size": 10409970,
+    "checksum": "md5:c111c0657f00352a10d6a1874a123fe9"
+   },
+   {
+    "key": "zz-TheTuringWay-Latest-Scriberia-2022-Nov-AllPDF-without-text.zip",
+    "size": 24522771,
+    "checksum": "md5:aa632e33f33507890f4b35496393b642"
+   },
+   {
+    "key": "zz-TheTuringWay-previous-Scriberia-2022-Jun-AllJPG-English-text.zip",
+    "size": 229664705,
+    "checksum": "md5:34af4da71701d63b4df6fed2f56f3fe7"
+   },
+   {
+    "key": "zz-TheTuringWay-previous-Scriberia-2022-Jun-allJPGs-without-text.zip",
+    "size": 124669929,
+    "checksum": "md5:15ca17583f09c1d9c00a688355c4f65c"
+   },
+   {
+    "key": "investing-in-community.pdf",
+    "size": 2710986,
+    "checksum": "md5:ca332e6e00fb5db2043da0cbe0185970"
+   },
+   {
+    "key": "zz-TheTuringWay-previous-Scriberia-2022-Jun-AllPDF-English-text.zip",
+    "size": 207279063,
+    "checksum": "md5:aeebb9255dd34d9eec4af3259cec37d2"
+   },
+   {
+    "key": "zz-TheTuringWay-previous-Scriberia-2022-Jun-allPDFs-without-text.zip",
+    "size": 116506786,
+    "checksum": "md5:4fd6614fde882358c63cbaa6c6076724"
+   },
+   {
+    "key": "hybrid-collab.pdf",
+    "size": 2656032,
+    "checksum": "md5:279cc3402e05fcaec158e7d503222bc2"
+   },
+   {
+    "key": "people-process.jpg",
+    "size": 2811521,
+    "checksum": "md5:ea84460caf2e13eb9bec28c46cf7481b"
+   },
+   {
+    "key": "open-ai.jpg",
+    "size": 3054701,
+    "checksum": "md5:1989f290980c240b956d169fec4eedc8"
+   },
+   {
+    "key": "practitioners-hub.jpg",
+    "size": 3361194,
+    "checksum": "md5:37c4d0d0477be394027838a2691fd693"
+   },
+   {
+    "key": "notebook-cycle.jpg",
+    "size": 2626567,
+    "checksum": "md5:fc1dd2920d72e85f1e84457ce60ad48e"
+   },
+   {
+    "key": "maintenance-turing-way.jpg",
+    "size": 3472028,
+    "checksum": "md5:e919e6a5f425909f280f8685e3979227"
+   },
+   {
+    "key": "responsible-data-use.jpg",
+    "size": 2571279,
+    "checksum": "md5:ce8c628894c0ebef2bc75b4cb64ff372"
+   },
+   {
+    "key": "data-wrangler.jpg",
+    "size": 2632126,
+    "checksum": "md5:33e928e69e0f3a0bb27c739c922d5fcc"
+   },
+   {
+    "key": "rse-roles.jpg",
+    "size": 2734197,
+    "checksum": "md5:5bfd0cf3411f5da667f3adf9d32d02a0"
+   },
+   {
+    "key": "seasonal-care.jpg",
+    "size": 2889261,
+    "checksum": "md5:1432ddbac1a3177974d093d152fdf6fe"
+   },
+   {
+    "key": "data-curation.jpg",
+    "size": 3092027,
+    "checksum": "md5:a643957fdffc64809a7cec4e07eea6ce"
+   },
+   {
+    "key": "skill-sharing.jpg",
+    "size": 2128626,
+    "checksum": "md5:1d226b1b0dca96e8de3337cb9bf21ba3"
+   },
+   {
+    "key": "maintenance-open-source.jpg",
+    "size": 3466113,
+    "checksum": "md5:8e9838a108525492b994798d2eb68b4c"
+   },
+   {
+    "key": "turing-way-talks.jpg",
+    "size": 2179322,
+    "checksum": "md5:3623852dd60e552669ffffedccf2028a"
+   },
+   {
+    "key": "accessibility-guide.jpg",
+    "size": 3231619,
+    "checksum": "md5:b7b5e27d127d50b5351c1097e8e6354f"
+   },
+   {
+    "key": "localisation.jpg",
+    "size": 3172519,
+    "checksum": "md5:1105da492fb79cf32b97294eb1d52e14"
+   },
+   {
+    "key": "investing-in-community.jpg",
+    "size": 2707017,
+    "checksum": "md5:802cfc17ec6f204de7951db9e7cd9a99"
+   },
+   {
+    "key": "hybrid-collab.jpg",
+    "size": 2652063,
+    "checksum": "md5:7b9e51dd746c40c0b287ae9c7163e3e1"
+   }
+  ]
+ },
+ {
+  "id": 8169292,
+  "created": "2023-07-20T15:01:03.505360+00:00",
+  "doi_url": "https://doi.org/10.5281/zenodo.8169292",
+  "files": [
+   {
+    "key": "zz-TheTuringWay-Scriberia-2019-20-SVG-where-available.zip",
+    "size": 10409970,
+    "checksum": "md5:c111c0657f00352a10d6a1874a123fe9"
+   },
+   {
+    "key": "zz-TheTuringWay-Latest-Scriberia-2023-May-AllJPG-without-text.zip",
+    "size": 3907854,
+    "checksum": "md5:cfb3ed67f80cf974722b8a5cb33b89d8"
+   },
+   {
+    "key": "zz-TheTuringWay-Latest-Scriberia-2023-May-AllJPG-English-text.zip",
+    "size": 4508450,
+    "checksum": "md5:169a2800fcc7bbe0a78fdbf3da93bb73"
+   },
+   {
+    "key": "zz-TheTuringWay-Latest-Scriberia-2023-May-AllPDF-without-text.zip",
+    "size": 3957447,
+    "checksum": "md5:8cdcd718e50c3dbab280b5541fb21a9b"
+   },
+   {
+    "key": "zz-TheTuringWay-Latest-Scriberia-2023-May-AllPDF-English-text.zip",
+    "size": 4554766,
+    "checksum": "md5:0c77e79259cffa08ea3d1188c5a43392"
+   },
+   {
+    "key": "zz-TheTuringWay-previous-Scriberia-2022-Nov-AllJPG-English-text.zip",
+    "size": 92365876,
+    "checksum": "md5:4f5024fdfb50e4850995574192eb2adc"
+   },
+   {
+    "key": "zz-TheTuringWay-previous-Scriberia-2022-Nov-AllJPGs-without-text.zip",
+    "size": 46816999,
+    "checksum": "md5:00cce59dfdbd8e9e203619c8361833ee"
+   },
+   {
+    "key": "zz-TheTuringWay-previous-Scriberia-2022-Nov-AllPDF-English-text.zip",
+    "size": 92881857,
+    "checksum": "md5:32253a1c095ed125636ccbf2d70de84f"
+   },
+   {
+    "key": "zz-TheTuringWay-previous-Scriberia-2022-Nov-AllPDFs-without-text.zip",
+    "size": 47083093,
+    "checksum": "md5:ba9fd82005824aecf74f15018fdb36d0"
+   },
+   {
+    "key": "open-hardware.jpg",
+    "size": 7015472,
+    "checksum": "md5:a68d7e7a308c9b50b3161b3109af715b"
+   },
+   {
+    "key": "data-hazard-without-text.jpg",
+    "size": 5578263,
+    "checksum": "md5:9ed227db0f4596c3a580ea2a1d6457ea"
+   },
+   {
+    "key": "environmental-impact.jpg",
+    "size": 6238524,
+    "checksum": "md5:75f8314af31a7e6409c95f87cf1df16a"
+   },
+   {
+    "key": "environmental-impact-without-text.jpg",
+    "size": 5846478,
+    "checksum": "md5:a0d6a6da6319d851315d9d4bda7571e9"
+   },
+   {
+    "key": "research-community-manager.jpg",
+    "size": 5712942,
+    "checksum": "md5:227afd16542302c1d80487d2f3dd5dbd"
+   },
+   {
+    "key": "executable-notebooks.jpg",
+    "size": 5540725,
+    "checksum": "md5:8b00a2d57e8098e10b1d2f8c43f58330"
+   },
+   {
+    "key": "open-hardware-without-text.jpg",
+    "size": 6455342,
+    "checksum": "md5:3e00c857bb662544b66398ad66ea657e"
+   },
+   {
+    "key": "data-hazard.jpg",
+    "size": 6291812,
+    "checksum": "md5:a276c3afcc2b8a54004131ca382a1b9d"
+   },
+   {
+    "key": "open-science-barriers.jpg",
+    "size": 5492131,
+    "checksum": "md5:1bae30a870f5ed7e67c126b8c5eaaa14"
+   },
+   {
+    "key": "open-peer-review-without-text.jpg",
+    "size": 5953063,
+    "checksum": "md5:23ba115b9acd15a7915b304f6b893818"
+   },
+   {
+    "key": "scientific-assessment.jpg",
+    "size": 5586120,
+    "checksum": "md5:3b4c27606277f6a3eabf9c090be72916"
+   },
+   {
+    "key": "research-community-managers-without-text.jpg",
+    "size": 4841402,
+    "checksum": "md5:f608088bca2a0f8ac35d69bc9d9c57e3"
+   },
+   {
+    "key": "open-science-barriers-without-text.jpg",
+    "size": 5194119,
+    "checksum": "md5:63a8066b3847575ced484bb6f26efe40"
+   },
+   {
+    "key": "academia-industry-partnership-without-text.jpg",
+    "size": 6387952,
+    "checksum": "md5:2793dc150d3f4c02ef4c03229de4b172"
+   },
+   {
+    "key": "academic-industry-partnership.jpg",
+    "size": 6682846,
+    "checksum": "md5:48d8e324c3cec32b83e18abd8e8251c8"
+   },
+   {
+    "key": "turing-roche-partnership.jpg",
+    "size": 5443236,
+    "checksum": "md5:4f3758f293b8735e24a43ec22359f828"
+   },
+   {
+    "key": "scientific-assessment-without-text.jpg",
+    "size": 5137532,
+    "checksum": "md5:40c717b207436fad6a949d3b07f2ef62"
+   },
+   {
+    "key": "turing-roche-partnership-without-text.jpg",
+    "size": 4921008,
+    "checksum": "md5:eff8377041b6a9ca3dae7ca8514e65f7"
+   },
+   {
+    "key": "open-peer-review.jpg",
+    "size": 6634583,
+    "checksum": "md5:460ccf946cab63f5cf0da4e1b52f6054"
+   },
+   {
+    "key": "executable-notebooks-without-text.jpg",
+    "size": 4945350,
+    "checksum": "md5:307f593cde19e10e30c37862f9e67a6a"
+   },
+   {
+    "key": "justice-system-without-text.jpg",
+    "size": 4873735,
+    "checksum": "md5:aa0cf3431dbf651a8150605d79d6c2cc"
+   },
+   {
+    "key": "justice-system.jpg",
+    "size": 5751704,
+    "checksum": "md5:b88914b2fa2610c5ac988c444f7b11b3"
+   },
+   {
+    "key": "glue-work-without-text.jpg",
+    "size": 4919282,
+    "checksum": "md5:da7785312b264de5036d0fed12873bd6"
+   },
+   {
+    "key": "glue-work.jpg",
+    "size": 5200985,
+    "checksum": "md5:2b901f1221961a7ffda11257bc2a170a"
+   },
+   {
+    "key": "five-years-partnership-without-text.jpg",
+    "size": 4721191,
+    "checksum": "md5:76b5cf05a6729b379e2530c8216e13c7"
+   },
+   {
+    "key": "five-year-partnership.jpg",
+    "size": 5246241,
+    "checksum": "md5:1c3bbb7a5e8ed645b5e09ffa4c2b7f6f"
+   },
+   {
+    "key": "multi-tasking-community-manager.jpg",
+    "size": 4545907,
+    "checksum": "md5:a11e071e1d08e024b76615d5782d9def"
+   },
+   {
+    "key": "project-cycle-ethical-checks-without-text.jpg",
+    "size": 5023635,
+    "checksum": "md5:c55aed7d648dba7961cb0762013c9cce"
+   },
+   {
+    "key": "project-cycle-ethical-checks.jpg",
+    "size": 6017556,
+    "checksum": "md5:acedee89922a6bce12897c0d03604f6a"
+   }
+  ]
+ },
+ {
+  "id": 10556824,
+  "created": "2024-01-25T10:09:47.539702+00:00",
+  "doi_url": "https://doi.org/10.5281/zenodo.10556824",
+  "files": [
+   {
+    "key": "BookDash-withText.jpg",
+    "size": 4250887,
+    "checksum": "md5:7ce59084b3eecc12ca89a612b79aa62a"
+   },
+   {
+    "key": "Open-vs-close-Mindset.jpg",
+    "size": 2247980,
+    "checksum": "md5:1204dd732b69f3c1648182d112acc4d1"
+   },
+   {
+    "key": "Maintainers-notext.jpg",
+    "size": 2860530,
+    "checksum": "md5:f5703dcb6af7b1174fd155a51a7866f2"
+   },
+   {
+    "key": "Best practices-open science-industry-smaller.jpg",
+    "size": 2349077,
+    "checksum": "md5:44b8d075b22fcc29404742bd3800987e"
+   },
+   {
+    "key": "Best practices-open science-industry- bigger.jpg",
+    "size": 2284067,
+    "checksum": "md5:c8e9b46b96bea658a868817e72df3974"
+   },
+   {
+    "key": "PractitionersHub-ExpertsinResidence.jpg",
+    "size": 2934748,
+    "checksum": "md5:52506b1064d505fadb783456e5eb7013"
+   },
+   {
+    "key": "Theory-of-change-colours.jpg",
+    "size": 3424837,
+    "checksum": "md5:9e73b09c0fd14eaf3df7b3976b309d33"
+   },
+   {
+    "key": "Modular, open and scalable platform.jpg",
+    "size": 2939736,
+    "checksum": "md5:5aa24e9f0d1200722ec7fe80bdecbc48"
+   },
+   {
+    "key": "Theory-of-change-withoutcolor.jpg",
+    "size": 2357865,
+    "checksum": "md5:338e4fb26d16d7ad55193283344c39bf"
+   },
+   {
+    "key": "Balancing-NoText.jpg",
+    "size": 1634781,
+    "checksum": "md5:6753104a8f8c1ae59762aa93b5aed97d"
+   },
+   {
+    "key": "Book Dash session-notext.jpg",
+    "size": 2289339,
+    "checksum": "md5:f32cd3a0df4dd588b89a161d57e4812a"
+   },
+   {
+    "key": "Code review-directions.jpg",
+    "size": 2037265,
+    "checksum": "md5:967a344fce9fa72efb9eaaf316c8fd1e"
+   },
+   {
+    "key": "CollaborationsCafe-WithText.jpg",
+    "size": 3236445,
+    "checksum": "md5:8d3265a1e695670e022e814c9f89461b"
+   }
+  ]
+ },
+ {
+  "id": 10654984,
+  "created": "2024-04-22T10:47:45.163326+00:00",
+  "doi_url": "https://doi.org/10.5281/zenodo.10654984",
+  "files": [
+   {
+    "key": "zz-TheTuringWay-Latest-Scriberia-2023-Nov-AllJPG-English-text.zip",
+    "size": 32507335,
+    "checksum": "md5:c0fbfce299792ce923d8c8497d5885e0"
+   },
+   {
+    "key": "modular-platform.jpg",
+    "size": 2939736,
+    "checksum": "md5:5aa24e9f0d1200722ec7fe80bdecbc48"
+   },
+   {
+    "key": "balanced-data-without-text-only.jpg",
+    "size": 1634781,
+    "checksum": "md5:6753104a8f8c1ae59762aa93b5aed97d"
+   },
+   {
+    "key": "zz-TheTuringWay-previous-Scriberia-2023-Nov-AllPDF-English-text.zip",
+    "size": 131851596,
+    "checksum": "md5:35a1915d7014ffec75a1f7dd6742edb5"
+   },
+   {
+    "key": "theory-of-change-v1.jpg",
+    "size": 3424837,
+    "checksum": "md5:9e73b09c0fd14eaf3df7b3976b309d33"
+   },
+   {
+    "key": "working-group-without-text-only.jpg",
+    "size": 2289339,
+    "checksum": "md5:f32cd3a0df4dd588b89a161d57e4812a"
+   },
+   {
+    "key": "collaboration-cafe.jpg",
+    "size": 3236445,
+    "checksum": "md5:8d3265a1e695670e022e814c9f89461b"
+   },
+   {
+    "key": "code-review-directions-without-text-only.jpg",
+    "size": 2037265,
+    "checksum": "md5:967a344fce9fa72efb9eaaf316c8fd1e"
+   },
+   {
+    "key": "zz-TheTuringWay-previous-Scriberia-2023-Nov-AllPDFs-without-text.zip",
+    "size": 65220964,
+    "checksum": "md5:1f1ed328b8e09bbdb1861f3848138dc2"
+   },
+   {
+    "key": "zz-TheTuringWay-Latest-Scriberia-2023-Nov-AllPDF-without-text.zip",
+    "size": 17593587,
+    "checksum": "md5:48f6e8b09589d6c1e4b674eb4cbff7fd"
+   },
+   {
+    "key": "zz-TheTuringWay-Scriberia-2019-20-SVG-where-available.zip",
+    "size": 10409970,
+    "checksum": "md5:c111c0657f00352a10d6a1874a123fe9"
+   },
+   {
+    "key": "book-dash-collaboration.jpg",
+    "size": 4250887,
+    "checksum": "md5:7ce59084b3eecc12ca89a612b79aa62a"
+   },
+   {
+    "key": "best-practice-exchange-v1.jpg",
+    "size": 2284067,
+    "checksum": "md5:c8e9b46b96bea658a868817e72df3974"
+   },
+   {
+    "key": "zz-TheTuringWay-Latest-Scriberia-2023-Nov-AllJPG-without-text.zip",
+    "size": 17554819,
+    "checksum": "md5:6ee85344e2e6bdcd3f54c2432e320033"
+   },
+   {
+    "key": "open-vs-close-license-without-text-only.jpg",
+    "size": 2247980,
+    "checksum": "md5:1204dd732b69f3c1648182d112acc4d1"
+   },
+   {
+    "key": "zz-TheTuringWay-previous-Scriberia-2023-Nov-AllJPGs-without-text.zip",
+    "size": 64901907,
+    "checksum": "md5:6b415269ea58ce456dfd6f97b4d1996b"
+   },
+   {
+    "key": "practitioners-hub-experts.jpg",
+    "size": 2934748,
+    "checksum": "md5:52506b1064d505fadb783456e5eb7013"
+   },
+   {
+    "key": "governance-maintainers-without-text-only.jpg",
+    "size": 2860530,
+    "checksum": "md5:f5703dcb6af7b1174fd155a51a7866f2"
+   },
+   {
+    "key": "zz-TheTuringWay-previous-Scriberia-2023-Nov-AllJPG-English-text.zip",
+    "size": 131229236,
+    "checksum": "md5:3fccea2fae4ede0a04cea6c50c38a85f"
+   },
+   {
+    "key": "zz-TheTuringWay-Latest-Scriberia-2023-Nov-AllPDF-English-text.zip",
+    "size": 31615873,
+    "checksum": "md5:1044130545551d453e856efe3c8fdc7b"
+   }
+  ]
+ },
+ {
+  "id": 13882307,
+  "created": "2024-10-02T16:00:45.812159+00:00",
+  "doi_url": "https://doi.org/10.5281/zenodo.13882307",
+  "files": [
+   {
+    "key": "open-development.jpg",
+    "size": 6091327,
+    "checksum": "md5:561f464a815f3620544004af67c71449"
+   },
+   {
+    "key": "zz-TheTuringWay-Latest-Scriberia-2024-May-AllPDF-without-text.zip",
+    "size": 51416516,
+    "checksum": "md5:a50daad4e412877b8138f4b4367fc3ac"
+   },
+   {
+    "key": "ambassador-program.jpg",
+    "size": 5413354,
+    "checksum": "md5:66fe5b0b5ca9f934b390d6423dac2cba"
+   },
+   {
+    "key": "linting-no.jpg",
+    "size": 5116279,
+    "checksum": "md5:cffd73046ea580077e2942757044f27f"
+   },
+   {
+    "key": "peer-learning.jpg",
+    "size": 6221282,
+    "checksum": "md5:41c39903cb89976389faa72a3ac6f8cb"
+   },
+   {
+    "key": "performative-wokeness.jpg",
+    "size": 7283855,
+    "checksum": "md5:a0e65a5a2510bfac30968b4fca49a1ce"
+   },
+   {
+    "key": "r-development-guide.jpg",
+    "size": 5989671,
+    "checksum": "md5:b1cb37db27db71be567f1a0f5643627b"
+   },
+   {
+    "key": "zz-TheTuringWay-previous-Scriberia-2024-May-AllJPG-English-text.zip",
+    "size": 133700718,
+    "checksum": "md5:0d86481e09561598a545bd9b5dc561dd"
+   },
+   {
+    "key": "zz-TheTuringWay-previous-Scriberia-2024-May-AllPDFs-without-text.zip",
+    "size": 82813119,
+    "checksum": "md5:49c8272fdc853b6fd88e9648998b0905"
+   },
+   {
+    "key": "zz-TheTuringWay-previous-Scriberia-2024-May-AllPDF-English-text.zip",
+    "size": 163466553,
+    "checksum": "md5:ad12f04db73b272286903302dbf5517a"
+   },
+   {
+    "key": "zz-TheTuringWay-Latest-Scriberia-2024-May-AllJPG-English-text.zip",
+    "size": 72327857,
+    "checksum": "md5:f288fa38df6d49e4c1e0ca718b2a6cdc"
+   },
+   {
+    "key": "zz-TheTuringWay-Latest-Scriberia-2024-May-AllPDF-English-text.zip",
+    "size": 72326901,
+    "checksum": "md5:768974e3e143190ee1db6fd5ee064dba"
+   },
+   {
+    "key": "accessible-learning-paths.jpg",
+    "size": 8121610,
+    "checksum": "md5:0c24d070a70cabdebbef0a8da20c65b7"
+   },
+   {
+    "key": "learning-levels.jpg",
+    "size": 2886657,
+    "checksum": "md5:ccb8dc6db57db30484d9e6689b86dd6c"
+   },
+   {
+    "key": "case-study-framework.jpg",
+    "size": 5918805,
+    "checksum": "md5:c896b914a5d53856f8e78ff1f4991209"
+   },
+   {
+    "key": "zz-TheTuringWay-previous-Scriberia-2024-May-AllJPGs-without-text.zip",
+    "size": 82455178,
+    "checksum": "md5:84f4a053688d2a908519ec488587ed62"
+   },
+   {
+    "key": "data-repo.jpg",
+    "size": 8547984,
+    "checksum": "md5:c759aa6ee7ac4eaf2b85ce7f30171563"
+   },
+   {
+    "key": "feedback-loop-process.jpg",
+    "size": 8367690,
+    "checksum": "md5:10c2881ab942e256f3bb22e67e3139b3"
+   },
+   {
+    "key": "missing-data.jpg",
+    "size": 6734041,
+    "checksum": "md5:c539bb8a44195b1e4034c5f0ccce24d6"
+   },
+   {
+    "key": "performative-wokeness-2.jpg",
+    "size": 6887217,
+    "checksum": "md5:7ee943621e44ae171a81e70b004c8519"
+   },
+   {
+    "key": "creative-data.jpg",
+    "size": 5953922,
+    "checksum": "md5:3b69238dedb9500815c312e7cdf9552a"
+   },
+   {
+    "key": "zz-TheTuringWay-Latest-Scriberia-2024-May-AllJPG-without-text.zip",
+    "size": 51417122,
+    "checksum": "md5:5ed90b5cbeb8c82de6ad9e29cb30f109"
+   },
+   {
+    "key": "zz-TheTuringWay-Scriberia-2019-20-SVG-where-available.zip",
+    "size": 10409970,
+    "checksum": "md5:c111c0657f00352a10d6a1874a123fe9"
+   },
+   {
+    "key": "transformational-teaching.jpg",
+    "size": 2726867,
+    "checksum": "md5:671ef35ffce89643b9bddd269100333f"
+   },
+   {
+    "key": "embedding-justice.jpg",
+    "size": 5735921,
+    "checksum": "md5:557715ace2fc3278eb07ecf351f056c4"
+   },
+   {
+    "key": "turing-way-governance-2.jpg",
+    "size": 5571486,
+    "checksum": "md5:08e274e8ca8672bbfb52be0540899b28"
+   }
+  ]
+ }
+]

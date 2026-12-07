@@ -1,0 +1,39 @@
+[project]
+name = "turing-way-illustrations-gallery"
+version = "0.1.0"
+description = "A one-page gallery of The Turing Way Scriberia illustrations, built from the Zenodo archive."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pillow>=10.4",
+    "pyyaml>=6.0",
+]
+
+[dependency-groups]
+dev = [
+    "black>=25.1",
+    "pytest>=7.4",
+    "ruff>=0.1.15",
+]
+
+# The scripts are run directly and are not installed as a package.
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["scripts"]
+testpaths = ["tests"]
+
+# The scripts import each other by bare name, so editors need to look in scripts/.
+[tool.pyright]
+extraPaths = ["scripts"]
+
+[tool.pyrefly]
+search-path = ["scripts"]
+
+[tool.ruff]
+# Tells ruff the scripts' own modules (config, zenodo_source, ...) are local when sorting imports.
+src = ["scripts"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
