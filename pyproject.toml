@@ -11,7 +11,6 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-    "black>=25.1",
     "pytest>=7.4",
     "ruff>=0.1.15",
 ]
@@ -27,9 +26,6 @@ testpaths = ["tests"]
 # The scripts import each other by bare name, so editors need to look in scripts/.
 [tool.pyright]
 extraPaths = ["scripts"]
-
-[tool.pyrefly]
-search-path = ["scripts"]
 
 [tool.ruff]
 # Tells ruff the scripts' own modules (config, zenodo_source, ...) are local when sorting imports.
