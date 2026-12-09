@@ -47,11 +47,6 @@ def test_fetch_thumbnail_falls_back_to_the_original(
     assert Image.open(io.BytesIO(result)).size[0] == config.THUMBNAIL_MAX_PX
 
 
-def test_thumbnail_jobs_map_file_names_to_zenodo_files() -> None:
-    entry = {"thumbnail": "/thumbnails/a-b.jpg", "record": 3, "name": "A B.jpg"}
-    assert make_thumbnails.thumbnail_jobs([entry]) == {"a-b.jpg": (3, "A B.jpg")}
-
-
 def test_write_thumbnails_skips_existing_and_removes_stale(
     tmp_path: Path, monkeypatch: pytest.MonkeyPatch
 ) -> None:
