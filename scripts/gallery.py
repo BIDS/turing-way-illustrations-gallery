@@ -6,6 +6,7 @@ import argparse
 import logging
 from pathlib import Path
 
+import make_thumbnails
 import sync_gallery
 import zenodo_source
 
@@ -13,6 +14,7 @@ ROOT = Path(__file__).resolve().parent.parent
 STEPS = {
     "fetch": zenodo_source.save_versions,
     "sync": sync_gallery.write_gallery,
+    "thumbnails": make_thumbnails.make_all,
 }
 ALL = "all"
 LOG_FORMAT = "%(levelname)-7s %(message)s"

@@ -21,6 +21,10 @@ THUMBNAILS_DIR = "thumbnails"
 # Which files count as illustrations.
 IMAGE_EXTENSIONS = ("jpg", "jpeg", "png")
 
+# Thumbnail size in pixels on the longest side, and JPEG quality.
+THUMBNAIL_MAX_PX = 640
+THUMBNAIL_JPEG_QUALITY = 85
+
 # Runs of words in a file name that mark a version with or without lettering.
 # They are removed from titles. Longer runs must come before shorter ones.
 WITHOUT_TEXT_MARKERS = (
