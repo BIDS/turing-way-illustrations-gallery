@@ -129,7 +129,7 @@ def build_entries(versions: list[dict[str, Any]]) -> list[dict[str, Any]]:
         entries.append(
             {
                 "title": make_title(words),
-                "thumbnail": f"/{config.THUMBNAILS_DIR}/{unique}.jpg",
+                "thumbnail": f"{config.THUMBNAILS_DIR}/{unique}.jpg",
                 "url": zenodo_source.view_url(image["record"], image["name"]),
                 "tags": tags,
                 "record": image["record"],

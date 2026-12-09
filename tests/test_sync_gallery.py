@@ -94,4 +94,6 @@ def test_build_entries_one_card_per_distinct_image() -> None:
     assert textless["title"] == "Data hazard"
     assert textless["tags"] == ["July 2023", config.TAG_WITHOUT_TEXT]
     assert by_thumbnail["thank-you-2.jpg"]["tags"] == ["July 2023"]
+    # Relative to the page, so the site also works under a sub-path.
+    assert renamed["thumbnail"] == f"{config.THUMBNAILS_DIR}/binder-hub.jpg"
     assert [e["title"] for e in entries] == sorted(e["title"] for e in entries)
