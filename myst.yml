@@ -1,0 +1,16 @@
+version: 1
+project:
+  title: All Illustrations
+  description: A one-page gallery of the Scriberia illustrations made with The Turing Way community, built from the Zenodo archive.
+  plugins:
+    - https://github.com/myst-contrib/myst-listing/releases/latest/download/plugin.mjs
+  # Copies the thumbnails folder into the built site so the gallery cards can load them
+  static_files:
+    - thumbnails
+  toc:
+    - file: index.md
+site:
+  template: book-theme
+  title: The Turing Way Scriberia Illustrations
+  options:
+    logo_text: The Turing Way Scriberia Illustrations
