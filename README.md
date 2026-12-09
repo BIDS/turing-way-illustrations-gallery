@@ -46,7 +46,7 @@ To add a library, use `uv add <name>` (or `uv add --dev <name>` for a developmen
 
 - **One card per image.** Every JPEG or PNG uploaded to Zenodo as a file of its own, in any of the archive's 13 versions.
 - **Duplicates.** Zenodo gives each file a checksum. Files with the same checksum are the same image, so an image renamed or re-uploaded in a later version appears once.
-- **Title.** Made from the most recent file name: `FAIRDomains.jpg` becomes "FAIR domains". Spellings to restore (AI, DOI, ORCID and so on) are in `scripts/config.py`.
+- **Title.** Made from the most recent file name: `FAIRDomains.jpg` becomes "FAIR domains".
 - **Tags.** The month the image was first uploaded to Zenodo, plus "Without text" when the file name says so.
 - **Link.** The full-size image on Zenodo, which opens in the browser.
 - **Layout.** Three cards per row, spread into the space the theme leaves empty right of the text. Both are set in `index.md` (`:grid-columns:` and the `col-page-right` class).
